@@ -2,13 +2,13 @@
   "audit": "Cedwyn internal HTML/CSS links and fragments",
   "pages_scanned": 14735,
   "references_checked": {
-    "resource": 367261,
-    "nav": 704119
+    "resource": 367272,
+    "nav": 704121
   },
-  "database_backed_paths": 7719,
+  "database_backed_paths": 7726,
   "unique_missing_destinations": 2423,
-  "missing_references": 74623,
-  "missing_navigation_references": 48032,
+  "missing_references": 74622,
+  "missing_navigation_references": 48031,
   "missing_resource_references": 26591,
   "unique_broken_fragments": 2541,
   "broken_fragment_references": 4911,
@@ -802,7 +802,7 @@
     {
       "kind": "nav",
       "path": "/research/>*.html",
-      "references": 35,
+      "references": 34,
       "examples": [
         {
           "from": "/research/evidence/ev-0039-wgr-tenancy-offers-1959-1965/",
