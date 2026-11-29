@@ -8,3 +8,6 @@ not start that build on its own (bucklerfamily-estate#4). Until an automatic wat
 | Date (UTC) | App | Source commit | Reason |
 |---|---|---|---|
 | 2026-11-16 | Mr Wolf v4.0.0 | unclehowell/cedwyn-mr-wolf 239c237 (PR #21) | Legal Threshold Tree and Tree/Gauge toggle |
+| 2026-11-29 | Old Bill 3.0.3 | unclehowell/cedwyn-oldbill edba28d (PR #5; includes PR #1) | First-paint fallbacks, accessible heading, status refresh and same-site data paths |
+| 2026-11-29 | Research Library search | unclehowell/cedwyn-research 2552262 (PR #64) | Add /research/search/ hand-off to catalogue search |
+| 2026-11-29 | E-books mobile buy box | unclehowell/cedwyn-ebooks 79690eb (PR #12) | Bring the buy box onto the first screen at phone width |
