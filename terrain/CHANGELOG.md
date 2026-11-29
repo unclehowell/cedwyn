@@ -1,7 +1,44 @@
+## 0.13.0 — playback, mobile layout and spectral guide overhaul (29 Nov 2026)
+
+- Playback starts only after an explicit Play action; the initial auto-run no longer races ahead before mobile audio is unlocked.
+- Pause pauses the current narration and resume continues that same audio position instead of advancing to another event.
+- A readable minimum event dwell prevents the 5× setting from behaving like fast-forward when narration is unavailable or disabled.
+- Replaces the tiny illustrated guide with a cinematic, high-detail spectral portrait and a soft animated atmospheric halo.
+- Adds a map-first mobile layout: compact top layer controls, a separated bottom transport dock, a compact event caption, and a scrollable event sheet. Safe-area insets and narrow screens are handled explicitly.
+
+## 0.12.3 — complete spoken event narration (28 Nov 2026)
+
+- Fixes the narration path so each event speaks its year, full event title and complete catalogued description before advancing.
+- Removes the two-sentence / 360-character client truncation; sends the full description (up to 1,400 characters) to the voice Worker.
+- Raises the Worker description limit to 1,400 characters and hashes the complete spoken text into a v6 audio cache key. Old year-only clips and clips from earlier descriptions cannot be replayed.
+- Synchronises both tracked Worker source copies and updates the browser module cache-buster.
+- Keeps event progression locked until narration audio ends or fails.
+
+## 0.12.1 — narration, mobile transport and historical-count qualification (28 Nov 2026)
+
+- Tightens the illustrated guide's mouth envelope response to reduce visible lag against the narration waveform.
+- Clears pending narration and unloads the active clip when automatic narration is switched off, preventing a stale pending flag from blocking event progression.
+- Adds mobile transport-bar width guards for the chronology and Options control.
+- Qualifies the Stewart-plan count: 44 reconstructed outlines from up to 59 apparent numbered references; the numbering is provisional and must not be presented as 59 confirmed parcels. Records the possible 30/50 handwriting ambiguity.
+
+## 0.12.0 — Character guide and narration-locked event rail (27 Nov 2026)
+
+- Replaces the procedural ghost with the user-supplied illustrated character as a floating, camera-facing guide in the 3D world; mouth movement is driven by the live narration waveform.
+- Timeline shows the previous, current and next catalogued event years, with the current year emphasized. Dedicated skip-back and skip-forward controls move between dated events only.
+- Automatic event advancement waits for the current narration audio to finish (or fail) before starting another event. The 5× setting remains the default speed for non-narration dwell; it no longer cuts spoken events short.
+
+## 0.11.1 — Event narration includes descriptions
+
+- Fixed narration to speak the event year, title and a concise extract from the catalogued event description, rather than the hard-coded headline alone.
+- Passed event narration data from the timeline to the voice Worker and versioned its audio cache to prevent old headline-only clips being replayed.
+- Tracked the deployed voice Worker source in this repository.
+
 # Changelog — Wales 3D world
 
 | Version | Date | Change |
 |---|---|---|
+| 0.11.0 | 27 Nov 2026 | Replaces the tall auto-opening event card with a compact bottom banner showing only the year and event title; selecting the banner pauses playback and opens the complete event record with source links. Default playback is 5×; the playhead jumps directly between dated events so unrecorded years are skipped rather than rendered as empty stops. Closing a record no longer skips its dwell, and resuming playback preserves the current event. |
+| 0.10.0 | 26 Nov 2026 | Restores the preserved 1535–today, 40-event looping historical timelapse and adds a floating spectral guide in the 3D scene. The guide's mouth follows the live narration waveform through Web Audio (with a media-clock fallback), floats beside the camera through the tour, and disappears when the timelapse is exited. Base-world place labels are suppressed during playback to prevent duplicate/stale labels. Mobile transport uses a dedicated full-width timeline row; event titles clear the close control. Voice Worker CORS now includes the production apex domain. The voice Worker is not called on page load; the visitor must explicitly tap Hear or start playback before per-event narration begins, avoiding unsolicited AI inference on passive visits. No narration requests or AI inference were made for this change. |
 | 0.4.0 | 8 Nov 2026 | The title line in the top bar (Llandough & Leckwith) is replaced by two show/hide toggles, 'Uber H3' and 'buildings' (● on, ○ off). H3 cells now start at resolution 14 (the default) and count up to 15; resolutions 10–12 are gone. The cells are computed in the browser with h3-js 4.1.0 (vendor/, Apache 2.0) and drawn as lines draped on the LiDAR ground round the view centre (about 200 m at res 14, 75 m at res 15), so no cell files are added. Lat/lon to the local frame uses a quadratic fit on the corners of the earlier res-11 cells (0.07 m max residual). Tapping a parcel gives its res-14 cell count. URL options ?h3=0, ?bld=0, ?h3res=15. |
 | 0.3.3 | 8 Nov 2026 | three.js through an import map onto the vendored three r160 (/_ext/ on cedwyn.bucklerfamily.estate), Sky and BufferGeometryUtils vendored in vendor/. The +esm CDN paths are gone: the site build stored them with no file type, so browsers refused them as modules and the world could not start inside the main site. Now also served at /terrain/ and the Wales hub's 3D map tile (cedwyn#528). |
 | 0.3.2 | 7 Nov 2026 | Site header: this page is webapp 31 of 59 (Virtual Tour · Wales, /wales/ opens it). One line before ghf-boot.js tells the shared header which webapp it is on, so it shows "31 of 59" with ‹ to 30 and › to 32 (cedwyn#497, cedwyn#351). Header only. |
