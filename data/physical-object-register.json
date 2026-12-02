@@ -1,0 +1,321 @@
+{
+  "schema": "cedwyn_physical_object_register/v0.1",
+  "status": "working_seed_not_yet_integrated_into_catalogue_or_public_site",
+  "purpose": "A lead register for physical objects, material groups and archaeological archive custody, separate from documentary evidence records. Not a verified inventory of everything removed from Great House Farm / Tŷ Mawr.",
+  "site_scope": {
+    "name": "Great House Farm / Tŷ Mawr, Llandough-juxta-Penarth",
+    "her_reference": "GGAT02038s",
+    "nprn": 20182,
+    "place_disambiguation": "Do not conflate this site with Llandough near Cowbridge or the separate Llandough Farm associated with the 1978–79 Roman villa investigation."
+  },
+  "status_vocabulary": [
+    "observed_in_contemporary_record",
+    "described_only_in_later_record",
+    "reported_found_after_demolition",
+    "reported_held_by_institution_location_unverified",
+    "reported_lost",
+    "disposal_documented",
+    "not_located_after_defined_search",
+    "physically_inspected",
+    "unresolved"
+  ],
+  "rules": [
+    "A later record describing an object is not proof that the researcher physically inspected it.",
+    "Reported lost does not mean deliberately destroyed; retain the reporting source and exact wording.",
+    "An institution being named as custodian does not establish an accession number, present store location or current physical custody.",
+    "Keep object identity, source quality, custody status and legal significance separate.",
+    "Never infer a transfer, owner, recipient, disposal destination, dimensions or material not stated by a source.",
+    "Do not merge the 1994 LLAN94 excavation archive or its accessions with the c.1880 ironwork lead without a record proving the connection."
+  ],
+  "physical_objects": [
+    {
+      "object_id": "OBJ-1988-0001",
+      "label": "Carved dressed-stone capital",
+      "class": "architectural_stone",
+      "original_context": "Reported beside the front door; possibly originated from the old church.",
+      "first_observation": {
+        "date": null,
+        "observer": null,
+        "source": "HER GGAT02038s",
+        "basis": "Description in the Historic Environment Record; original observation record not yet checked."
+      },
+      "physical_description": {
+        "material": "dressed stone (as described)",
+        "dimensions": null,
+        "condition": null
+      },
+      "status": "reported_lost",
+      "custody": {
+        "last_reported_location": "Beside the front door before demolition",
+        "current_custodian": null,
+        "current_location": null,
+        "last_verified_date": null,
+        "transfer_chain": []
+      },
+      "limitations": [
+        "The HER says the capital was lost during demolition; this does not establish whether it was destroyed, removed, salvaged, discarded or retained privately.",
+        "Possible church origin is not independently established."
+      ],
+      "next_actions": [
+        "Locate the underlying HER source and original demolition-period photographs.",
+        "Check contractor, salvage, clearance and private-collection records for a matching carved capital."
+      ],
+      "source_refs": [
+        {
+          "type": "historic_environment_record",
+          "reference": "GGAT02038s",
+          "url": "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT02038s",
+          "access_status": "public_record_reference_only"
+        }
+      ]
+    },
+    {
+      "object_id": "OBJ-1988-0002",
+      "label": "Fireplace jamb",
+      "class": "architectural_stone",
+      "original_context": "Fireplace; exact room and original position not yet established.",
+      "first_observation": {
+        "date": null,
+        "observer": null,
+        "source": "HER GGAT02038s",
+        "basis": "HER reports that a fireplace jamb was found after demolition; original field note and photograph not yet checked."
+      },
+      "physical_description": {
+        "material": "not established",
+        "dimensions": null,
+        "condition": null
+      },
+      "status": "reported_found_after_demolition",
+      "custody": {
+        "last_reported_location": "Found after demolition; subsequent location unknown",
+        "current_custodian": null,
+        "current_location": null,
+        "last_verified_date": null,
+        "transfer_chain": []
+      },
+      "limitations": [
+        "The report of recovery does not identify the finder, date, recipient or present custodian."
+      ],
+      "next_actions": [
+        "Obtain the original post-demolition field record and photographs.",
+        "Trace any handover, accession, salvage or private retention record."
+      ],
+      "source_refs": [
+        {
+          "type": "historic_environment_record",
+          "reference": "GGAT02038s",
+          "url": "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT02038s",
+          "access_status": "public_record_reference_only"
+        }
+      ]
+    },
+    {
+      "object_id": "OBJ-1988-0003",
+      "label": "Ogee-stopped beam with torus",
+      "class": "architectural_timber",
+      "original_context": "Reported among features identified in demolition rubble; original position not yet established.",
+      "first_observation": {
+        "date": null,
+        "observer": null,
+        "source": "HER GGAT02038s",
+        "basis": "HER description; original rubble assessment, dimensions and photographs not yet checked."
+      },
+      "physical_description": {
+        "material": "timber (as described)",
+        "dimensions": null,
+        "condition": null
+      },
+      "status": "described_only_in_later_record",
+      "custody": {
+        "last_reported_location": "Demolition rubble",
+        "current_custodian": null,
+        "current_location": null,
+        "last_verified_date": null,
+        "transfer_chain": []
+      },
+      "limitations": [
+        "Identification in rubble does not establish that the beam was recovered intact or removed from the site."
+      ],
+      "next_actions": [
+        "Compare the 1974 measured survey, post-demolition notes and photographs.",
+        "Search salvage, contractor and rubble-clearance records for timber recovery or disposal."
+      ],
+      "source_refs": [
+        {
+          "type": "historic_environment_record",
+          "reference": "GGAT02038s",
+          "url": "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT02038s",
+          "access_status": "public_record_reference_only"
+        }
+      ]
+    },
+    {
+      "object_id": "OBJ-C1880-0001",
+      "label": "Medieval ironwork, historically described as “armour”",
+      "class": "archaeological_metalwork",
+      "original_context": "Reportedly found beneath the rear-wing floor, with a possible discovery date around 1880.",
+      "first_observation": {
+        "date": null,
+        "observer": null,
+        "source": "1990 Great House Farm archaeological assessment as summarised in HER GGAT02038s",
+        "basis": "Later assessment/HER attribution; original discovery record and attribution chain remain to be checked."
+      },
+      "physical_description": {
+        "material": "iron (as described)",
+        "dimensions": null,
+        "condition": null
+      },
+      "status": "reported_held_by_institution_location_unverified",
+      "custody": {
+        "last_reported_location": "National Museum of Wales / Museum Wales",
+        "current_custodian": "Museum Wales (reported by the HER; accession not yet identified)",
+        "current_location": null,
+        "last_verified_date": null,
+        "transfer_chain": []
+      },
+      "limitations": [
+        "No accession number has yet been established for this particular ironwork.",
+        "The Museum Wales correspondence received 2 December 2026 concerns the separate 1994 accession references 95.56H and 95.64H; it is not an answer about this ironwork.",
+        "The possible c.1880 date and link to the rear-wing floor remain attributed statements, not independently verified here."
+      ],
+      "next_actions": [
+        "Ask Museum Wales for an accession/register search using the c.1880, rear-wing-floor, ironwork/armour and Great House Farm descriptions.",
+        "Request acquisition date, donor/source, original locality, accession number, historic photographs, present store location and transfer/loan/conservation history."
+      ],
+      "source_refs": [
+        {
+          "type": "historic_environment_record",
+          "reference": "GGAT02038s",
+          "url": "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT02038s",
+          "access_status": "public_record_reference_only"
+        }
+      ]
+    },
+    {
+      "object_id": "OBJ-1200-1300-0001",
+      "label": "Pottery sherds from the north-east slope",
+      "class": "archaeological_ceramics",
+      "original_context": "Slope north-east of the house.",
+      "first_observation": {
+        "date": null,
+        "observer": null,
+        "source": "HER GGAT02038s",
+        "basis": "HER reports sherds dated to the 12th to early 14th centuries; original context sheets and finds register not yet checked."
+      },
+      "physical_description": {
+        "material": "pottery (as described)",
+        "dimensions": null,
+        "condition": null
+      },
+      "status": "described_only_in_later_record",
+      "custody": {
+        "last_reported_location": "North-east slope of the house (findspot)",
+        "current_custodian": null,
+        "current_location": null,
+        "last_verified_date": null,
+        "transfer_chain": []
+      },
+      "limitations": [
+        "The date range is the HER's description and has not been independently reassessed.",
+        "The HER summary does not establish number of sherds, accession, deposit or present custody."
+      ],
+      "next_actions": [
+        "Locate original find records, inventory, photographs and any accession or deposit receipt.",
+        "Check whether the sherds were deposited with an archaeological archive or museum collection."
+      ],
+      "source_refs": [
+        {
+          "type": "historic_environment_record",
+          "reference": "GGAT02038s",
+          "url": "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT02038s",
+          "access_status": "public_record_reference_only"
+        }
+      ]
+    }
+  ],
+  "archive_groups": [
+    {
+      "archive_id": "ARCH-LLAN94-0001",
+      "label": "1994 Llandough / Great House Farm excavation archive",
+      "site_code": "LLAN94",
+      "reported_deposit": {
+        "repository": "National Museum of Wales / Museum Wales, Cardiff",
+        "date": "2006",
+        "source": "Cotswold Archaeology Archives Manager correspondence, 13 November 2026; underlying deposit record not yet obtained."
+      },
+      "accessions_under_clarification": [
+        {
+          "reference": "95.56H",
+          "relationship_to_archive": "1994 cemetery finds and bone donation; exact relationship to the LLAN94 archive and sub-numbers requires register confirmation."
+        },
+        {
+          "reference": "95.64H",
+          "relationship_to_archive": "Relationship to 95.56H not yet established; Museum Wales asked to clarify whether same deposit or separate accession/event."
+        }
+      ],
+      "human_remains": {
+        "reported_custody": "Cotswold Archaeology stated they would be in the same place as the archive.",
+        "burial_licence_reference": null,
+        "status": "reported_by_archaeological_contractor_not_independently_verified"
+      },
+      "current_status": "Deposit with Museum Wales reported; exact accession, inventory, box locations and current custody records outstanding.",
+      "open_enquiry": {
+        "recipient": "Museum Wales FOI Team",
+        "subject": "Accession clarification — 95.56H / 95.64H",
+        "sent": "2026-12-01",
+        "acknowledged": "2026-12-02",
+        "response_target": "2026-12-29",
+        "status": "waiting_for_substantive_reply"
+      },
+      "next_actions": [
+        "Await the 29 December 2026 accession clarification; do not send a duplicate.",
+        "After the response, request or identify the archive deposit receipt, complete finds and bone inventory, box list, context sheets, plans, section drawings, photographs, environmental registers and osteological records.",
+        "Keep burial-licence information as a separate access route; Cotswold Archaeology said it could not provide the licence information."
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "EVT-1989-0001",
+      "label": "Reported lorry clearance of demolition rubble",
+      "date": "1989-03-20",
+      "reported_time": "about 07:30",
+      "description": "A press-derived chronology reports lorries clearing rubble from the site. This is a lead for a material-disposition investigation, not proof of load count, contractor, destination or contents.",
+      "status": "reported_event_unverified_against_original_press_record",
+      "unknowns": [
+        "Identity of contractor and haulier",
+        "Vehicle and load count",
+        "Origin and exact collection point",
+        "Destination, tip or disposal site",
+        "Whether salvage was separated from waste",
+        "Any weighbridge tickets, invoices, site diaries or photographs"
+      ],
+      "next_actions": [
+        "Recover the original press report and photographs.",
+        "Search planning and building-control files, developer/agent correspondence, contractor accounts, haulage and disposal records."
+      ]
+    }
+  ],
+  "open_enquiries": [
+    {
+      "recipient": "Museum Wales",
+      "subject": "Accession clarification — 95.56H / 95.64H",
+      "sent": "2026-12-01",
+      "acknowledged": "2026-12-02",
+      "response_due_or_target": "2026-12-29",
+      "status": "waiting_for_substantive_reply"
+    },
+    {
+      "recipient": "Vale of Glamorgan Council",
+      "subject": "Demolition waste and rubble records (1988–1990)",
+      "sent": "2026-12-02",
+      "status": "sent_acknowledgement_not_yet_verified"
+    }
+  ],
+  "integration_requirements": [
+    "This file is a seed register only. It is not yet read by tools/build_db.py, the SQLite schema, GraphQL, the evidence browser or any public page.",
+    "Before public release, validate the schema, add a dedicated table and build-time ingestion, expose read-only object/custody queries, add UI views and tests, then verify the built and deployed site.",
+    "Do not mark an object accounted for until its current location is verified, disposal/destruction is documented, or a defined search and unresolved gap are recorded.",
+    "Keep evidence grade separate from custody status."
+  ]
+}
