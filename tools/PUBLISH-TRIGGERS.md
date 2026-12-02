@@ -12,3 +12,4 @@ not start that build on its own (bucklerfamily-estate#4). Until an automatic wat
 | 2026-11-29 | Research Library search | unclehowell/cedwyn-research 2552262 (PR #64) | Add /research/search/ hand-off to catalogue search |
 | 2026-11-29 | E-books mobile buy box | unclehowell/cedwyn-ebooks 79690eb (PR #12) | Bring the buy box onto the first screen at phone width |
 | 2026-12-02 | Mr Wolf 4.1.2 | unclehowell/cedwyn-mr-wolf c065424 | Rebuild production from the dedicated repository; stop resolving the legacy Cedwyn branch |
+| 2026-12-02 | Mr Wolf v4.1.4 | unclehowell/cedwyn-mr-wolf 87a1a56 | Rebuild production from the corrected bundled-data source; publish Tree and Gauge repairs |
