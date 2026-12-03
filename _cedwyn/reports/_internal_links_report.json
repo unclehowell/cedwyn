@@ -1,15 +1,15 @@
 {
   "audit": "Cedwyn internal HTML/CSS links and fragments",
-  "pages_scanned": 14742,
+  "pages_scanned": 14743,
   "references_checked": {
-    "resource": 367481,
-    "nav": 704426
+    "resource": 367495,
+    "nav": 704461
   },
   "database_backed_paths": 7730,
   "unique_missing_destinations": 2418,
-  "missing_references": 74641,
-  "missing_navigation_references": 48036,
-  "missing_resource_references": 26605,
+  "missing_references": 74648,
+  "missing_navigation_references": 48041,
+  "missing_resource_references": 26607,
   "unique_broken_fragments": 2541,
   "broken_fragment_references": 4911,
   "form_or_endpoint_actions_not_checked": {
@@ -19,7 +19,7 @@
     {
       "kind": "nav",
       "path": "/hive/",
-      "references": 14711,
+      "references": 14712,
       "examples": [
         {
           "from": "/404.html",
@@ -46,7 +46,7 @@
     {
       "kind": "nav",
       "path": "/mcp/",
-      "references": 14707,
+      "references": 14708,
       "examples": [
         {
           "from": "/404.html",
@@ -73,7 +73,7 @@
     {
       "kind": "resource",
       "path": "/blog/rss.xml",
-      "references": 11978,
+      "references": 11979,
       "examples": [
         {
           "from": "/chess/404.html",
@@ -100,7 +100,7 @@
     {
       "kind": "resource",
       "path": "/blog/atom.xml",
-      "references": 11978,
+      "references": 11979,
       "examples": [
         {
           "from": "/chess/404.html",
@@ -127,7 +127,7 @@
     {
       "kind": "nav",
       "path": "/subscribe/",
-      "references": 11259,
+      "references": 11260,
       "examples": [
         {
           "from": "/",
@@ -235,7 +235,7 @@
     {
       "kind": "nav",
       "path": "/catalogue/",
-      "references": 235,
+      "references": 236,
       "examples": [
         {
           "from": "/404.html",
@@ -802,7 +802,7 @@
     {
       "kind": "nav",
       "path": "/research/>*.html",
-      "references": 34,
+      "references": 35,
       "examples": [
         {
           "from": "/research/evidence/ev-0039-wgr-tenancy-offers-1959-1965/",
