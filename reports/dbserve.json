@@ -1,20 +1,20 @@
 {
- "db_version": "9cefd2923fbd",
- "paths_served_from_db": 7730,
- "blobs": 5100,
+ "db_version": "ad586a31822e",
+ "paths_served_from_db": 7734,
+ "blobs": 5102,
  "files_dropped": {
   "document": 3267,
   "image": 1502,
-  "data": 1572,
+  "data": 1576,
   "audio": 84
  },
  "bytes_dropped": {
   "document": 1254035789,
   "image": 133760651,
-  "data": 44057335,
+  "data": 44355666,
   "audio": 14922925
  },
- "bytes_dropped_total": 1446776700,
+ "bytes_dropped_total": 1447075031,
  "files_kept_as_well": {
   "image": 1106,
   "data": 158,
@@ -22,9 +22,9 @@
  },
  "kept_why": {
   "named in page markup": 748,
-  "link/meta tag": 46,
+  "link/meta tag": 42,
   "css url()": 28,
-  "fetched by script": 33,
+  "fetched by script": 37,
   "webapp database / A2UI surface (read without a service worker)": 50,
   "download file (.csv opened by a plain link, outside the service worker)": 23,
   "fetched by browsers outside a service worker": 16,
