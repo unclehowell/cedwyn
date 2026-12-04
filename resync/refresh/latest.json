@@ -1,7 +1,7 @@
 {
  "schema": "cedwyn-webapps-refresh/1.0",
- "date": "2026-11-30",
- "at": "2026-11-30T19:43:42Z",
+ "date": "2026-12-04",
+ "at": "2026-12-04T06:44:30Z",
  "central_catalogue": {
   "api_status": 200,
   "total": 2258,
@@ -18,8 +18,14 @@
   "core_record_files": null
  },
  "candidates_awaiting_review": 117,
- "builds_busy": [],
- "build_action": "dispatched build-cedwyn on main",
+ "builds_busy": [
+  {
+   "id": 47279521254,
+   "status": "in_progress",
+   "created": "2026-12-04T06:12:24Z"
+  }
+ ],
+ "build_action": "skipped: 1 build-cedwyn run(s) already queued or running",
  "llm_triage": {
   "status": "skipped: no LLM key set"
  },
