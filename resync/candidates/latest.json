@@ -1,14 +1,14 @@
 {
  "schema": "cedwyn-proposal/0.1.0",
  "kind": "catalogue_candidates_rolling_30d",
- "created": "2026-12-03",
+ "created": "2026-12-04",
  "note": "Add-only candidate list from the daily evidence resync (cedwyn#582). Nothing here is a catalogue record; no record ID is minted. Each item asks the spill / catalogue process whether a record should be added (catalogue-change PR). Existing records are never changed.",
  "counts": {
   "mail": 0,
-  "spill": 0,
-  "online": 0,
+  "spill": 31,
+  "online": 5,
   "labelled": 0,
-  "spill_pending": 80,
+  "spill_pending": 111,
   "catalogue_rows_checked": 2258
  },
  "spill_pending_ids": [
@@ -91,7 +91,38 @@
   "SP-00207",
   "SP-00208",
   "SP-00209",
-  "SP-00210"
+  "SP-00210",
+  "SP-00211",
+  "SP-00212",
+  "SP-00213",
+  "SP-00214",
+  "SP-00215",
+  "SP-00216",
+  "SP-00217",
+  "SP-00218",
+  "SP-00219",
+  "SP-00220",
+  "SP-00221",
+  "SP-00222",
+  "SP-00223",
+  "SP-00224",
+  "SP-00225",
+  "SP-00226",
+  "SP-00227",
+  "SP-00228",
+  "SP-00229",
+  "SP-00230",
+  "SP-00231",
+  "SP-00232",
+  "SP-00233",
+  "SP-00234",
+  "SP-00235",
+  "SP-00236",
+  "SP-00237",
+  "SP-00238",
+  "SP-00239",
+  "SP-00240",
+  "SP-00241"
  ],
  "items": [
   {
@@ -1951,7 +1982,98 @@
     "leckwith"
    ],
    "first_seen": "2026-11-12"
+  },
+  {
+   "key": "online:tna:MAF 32/1220/39/18",
+   "source": "online:tna",
+   "title": "Farm Reference: GN/39/18. Farm Name(s): Great House Farm. Addressee(s): J Williams, Great House Farm, Llandough;...",
+   "date_display": "1941-1943",
+   "holder": "The National Archives, Kew",
+   "type": "archive catalogue entry",
+   "summary": "Farm Reference: GN/39/18. Farm Name(s): Great House Farm. Addressee(s): J Williams, Great House Farm, Llandough; John Williams, Great House Farm, Llandough, Penarth; Mr John Williams, Great House Farm, Llandough, Penarth, Glamorgan. Farmer(s) or Occupier(s): J Williams, Great House Farm, Llandough, near Cardiff. Landowner(s): Ground Rents, Royds, Old Bute Estate. Acreage(s): 37 acres. OS Sheet Num",
+   "reference": "MAF 32/1220/39/18",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/04ef7668-3b44-4939-8ee8-15e5eb15f2a3",
+   "query": "\"Great House\" Llandough",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "llandough",
+    "great house farm",
+    "penarth"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "online:tna:MAF 32/1214/16/11",
+   "source": "online:tna",
+   "title": "Farm Reference: GN/16/11. Farm Name(s): Great House Farm. Addressee(s): Mr D J Jenkins, Great House...",
+   "date_display": "1941-1943",
+   "holder": "The National Archives, Kew",
+   "type": "archive catalogue entry",
+   "summary": "Farm Reference: GN/16/11. Farm Name(s): Great House Farm. Addressee(s): Mr D J Jenkins, Great House Farm, Llandough, Cowbridge, Glamorgan; Mr D J Jenkins, Great House Farm, Llandough, Cowbridge. Farmer(s) or Occupier(s): Mr David John Jenkins, Great House Farm, Llandough, near Cowbridge. Landowner(s): Mr L D Thomas, Ty Gwyn, Newton, Porthcawl, Glamorgan. Acreage(s): Acres 134. OS Sheet Number(s): ",
+   "reference": "MAF 32/1214/16/11",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/fabcfd3b-9f01-4a9e-a94b-722b70b3ad76",
+   "query": "\"Great House\" Llandough",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "llandough",
+    "great house farm"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "online:tna:MAF 32/1213/15/44",
+   "source": "online:tna",
+   "title": "Farm Reference: GN/15/44. Farm Name(s): New House Farm; New House. Addressee(s): Mr J Thomas, New...",
+   "date_display": "1941-1943",
+   "holder": "The National Archives, Kew",
+   "type": "archive catalogue entry",
+   "summary": "Farm Reference: GN/15/44. Farm Name(s): New House Farm; New House. Addressee(s): Mr J Thomas, New House Farm, Llanblethian, Glamorgan; J Thomas Esq, New House Farm, Llanblethian, Cowbridge. Farmer(s) or Occupier(s): J Thomas, New House, Llanblethian, near Cowbridge. Landowner(s): D Jenkins, Great House Farm, Llandough, Cowbridge; Church Commissioners, Agent: G W David, 11 Cathedral Road, Cardiff. ",
+   "reference": "MAF 32/1213/15/44",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/99b85c9b-631e-4b75-ba1f-00c84ed4946c",
+   "query": "\"Great House\" Llandough",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "llandough",
+    "great house farm"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "online:tna:MAF 32/1220/39/19",
+   "source": "online:tna",
+   "title": "Farm Reference: GN/39/19. Farm Name(s): Llandough Farm. Addressee(s): D Thomas and Son, Llandough Farm, Llandough;...",
+   "date_display": "1941-1943",
+   "holder": "The National Archives, Kew",
+   "type": "archive catalogue entry",
+   "summary": "Farm Reference: GN/39/19. Farm Name(s): Llandough Farm. Addressee(s): D Thomas and Son, Llandough Farm, Llandough; D Thomas and Son, Llandough Farm, Llandough, Penarth; Messrs D Thomas and Son, Llandough Farm, Penarth, Glamorgan. Farmer(s) or Occupier(s): Mr Thomas Thomas, Llandough Farm, Llandough, Penarth. Landowner(s): Royds and Co, 3 Castle Street, Cardiff. Acreage(s): Area 190 acres including",
+   "reference": "MAF 32/1220/39/19",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/bc7548db-e38b-494c-a56a-73ae1aaba7fc",
+   "query": "Llandough Penarth farm",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "llandough",
+    "penarth"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "online:tna:MAF 32/1220/39/1",
+   "source": "online:tna",
+   "title": "Farm Reference: GN/39/1. Farm Name(s): Merry Harriers. Addressee(s): Mr Thos B Clode, Melrose, Penlan Farm,...",
+   "date_display": "1941-1943",
+   "holder": "The National Archives, Kew",
+   "type": "archive catalogue entry",
+   "summary": "Farm Reference: GN/39/1. Farm Name(s): Merry Harriers. Addressee(s): Mr Thos B Clode, Melrose, Penlan Farm, Llandough, Penarth, Glamorgan; Thon B Clode, Melrose, Penlan, Llandough. Farmer(s) or Occupier(s): Mr T B Clode, Merry Harriers, Llandough, Penarth. Landowner(s): Western Ground Rents, 3 Castle Street, Cardiff; Executors of Late J Davies, Hazelhurst, Sully Road, Penarth. Acreage(s): 50.25 ac",
+   "reference": "MAF 32/1220/39/1",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/87479d9a-b577-4662-875b-5ad006d971a5",
+   "query": "Llandough Penarth farm",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "llandough",
+    "penarth"
+   ],
+   "first_seen": "2026-12-04"
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
