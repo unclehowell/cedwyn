@@ -35,3 +35,10 @@ The second key is stored on each record as `email.dedupe_key`.
 Additive only: a change to an existing email record goes as a pull request labelled `catalogue-change`.
 
 — Cedwyn editors
+
+## Draft emails (#2027; added 3 December 2026)
+`drafts-2027.json` holds outgoing emails drafted for the 2027 programme and published **before** they are sent (cedwyn-projects #36).
+Each is `kind: email` with `email.direction: "draft"`, `email.state: "DRAFT"`, tags `email`, `draft`, `2027`, and a title beginning
+"DRAFT — NOT SENT". The HTML email itself is in `drafts-2027/EV-NNNN.html`. Public copies sign off as "Requester" and carry no personal
+contact details. Review and approval are recorded in HubSpot; drafting changes are pull requests. On send the record moves to `SENT`;
+unsent drafts are never deleted. Schema: additive values only (`direction: draft`, optional draft fields); no existing record changes.
