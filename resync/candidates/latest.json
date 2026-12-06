@@ -1,7 +1,7 @@
 {
  "schema": "cedwyn-proposal/0.1.0",
  "kind": "catalogue_candidates_rolling_30d",
- "created": "2026-12-05",
+ "created": "2026-12-06",
  "note": "Add-only candidate list from the daily evidence resync (cedwyn#582). Nothing here is a catalogue record; no record ID is minted. Each item asks the spill / catalogue process whether a record should be added (catalogue-change PR). Existing records are never changed.",
  "counts": {
   "mail": 0,
@@ -2075,5 +2075,5 @@
    "first_seen": "2026-12-04"
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }
