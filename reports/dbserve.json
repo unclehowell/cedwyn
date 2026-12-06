@@ -1,27 +1,27 @@
 {
- "db_version": "5e4d9a3dd333",
+ "db_version": "b9897cf082a7",
  "paths_served_from_db": 7734,
  "blobs": 5103,
  "files_dropped": {
   "document": 3267,
-  "image": 1502,
+  "image": 1503,
   "data": 1576,
   "audio": 84
  },
  "bytes_dropped": {
   "document": 1254035789,
-  "image": 133760651,
-  "data": 44547077,
+  "image": 133782827,
+  "data": 44547127,
   "audio": 14922925
  },
- "bytes_dropped_total": 1447266442,
+ "bytes_dropped_total": 1447288668,
  "files_kept_as_well": {
-  "image": 1106,
+  "image": 1105,
   "data": 158,
   "document": 12
  },
  "kept_why": {
-  "named in page markup": 748,
+  "named in page markup": 747,
   "link/meta tag": 42,
   "css url()": 28,
   "fetched by script": 37,
