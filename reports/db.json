@@ -2,9 +2,9 @@
  "artifacts": 21865,
  "locations": 25950,
  "blobs": 5107,
- "blob_bytes": 694252281,
+ "blob_bytes": 694256687,
  "blob_skipped_over_cap": 9,
- "edges": 531754,
+ "edges": 531752,
  "nodes": 1689,
  "fts_rows": 16638,
  "captures": 184,
@@ -30,8 +30,8 @@
  "title_theory_refs": 36,
  "blobmap_paths": 7736,
  "blobmap_blobs": 5107,
- "db_version": "cd9ee441c9b2",
- "db_bytes": 925528064,
+ "db_version": "4cf00b9fce62",
+ "db_bytes": 925532160,
  "chunks": 3531,
  "chunk_max_bytes": 262144
 }
