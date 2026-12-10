@@ -1,15 +1,15 @@
 {
  "schema": "cedwyn-webapps-refresh/1.0",
- "date": "2026-12-07",
- "at": "2026-12-07T20:13:06Z",
+ "date": "2026-12-10",
+ "at": "2026-12-10T23:32:35Z",
  "central_catalogue": {
   "api_status": 200,
-  "total": 2258,
+  "total": 2259,
   "kinds": {
    "artifact": 25,
    "catalogue_candidate": 7,
    "email": 1138,
-   "evidence": 806,
+   "evidence": 807,
    "forensic_assessment": 64,
    "media": 120,
    "missing_record": 86,
