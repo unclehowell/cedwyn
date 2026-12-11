@@ -379,7 +379,8 @@
     "direction": {
      "enum": [
       "sent",
-      "received"
+      "received",
+      "draft"
      ]
     },
     "datetime": {
@@ -440,6 +441,46 @@
     "headers_only": {
      "type": "boolean",
      "description": "True for subject-access correspondence: sender, date and subject are shown, no transcript is published."
+    },
+    "state": {
+     "enum": [
+      "DRAFT",
+      "IN_REVIEW",
+      "APPROVED",
+      "SENT",
+      "WITHDRAWN_UNSENT",
+      "SUPERSEDED"
+     ],
+     "description": "Draft correspondence only (direction 'draft'; cedwyn-projects #36). Lifecycle state of an outgoing email published before sending."
+    },
+    "html": {
+     "type": "string",
+     "description": "Repo path of the HTML email (draft correspondence)."
+    },
+    "html_sha256": {
+     "type": "string"
+    },
+    "in_reply_to": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "send_window": {
+     "type": "string"
+    },
+    "open_question": {
+     "type": "string"
+    },
+    "subproject": {
+     "type": "string"
+    },
+    "review_task": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "HubSpot review task id (private register; reference only)."
     }
    }
   },
