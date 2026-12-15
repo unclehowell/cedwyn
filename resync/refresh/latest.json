@@ -1,7 +1,7 @@
 {
  "schema": "cedwyn-webapps-refresh/1.0",
- "date": "2026-12-10",
- "at": "2026-12-10T23:32:35Z",
+ "date": "2026-12-15",
+ "at": "2026-12-15T02:42:56Z",
  "central_catalogue": {
   "api_status": 200,
   "total": 2259,
@@ -17,7 +17,7 @@
   },
   "core_record_files": null
  },
- "candidates_awaiting_review": 122,
+ "candidates_awaiting_review": 5,
  "builds_busy": [],
  "build_action": "dispatched build-cedwyn on main",
  "llm_triage": {
