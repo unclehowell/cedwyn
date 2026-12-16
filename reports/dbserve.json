@@ -1,5 +1,5 @@
 {
- "db_version": "331c71f502e7",
+ "db_version": "04ea9591c810",
  "paths_served_from_db": 7734,
  "blobs": 5105,
  "files_dropped": {
@@ -22,9 +22,9 @@
  },
  "kept_why": {
   "named in page markup": 748,
-  "link/meta tag": 46,
+  "link/meta tag": 42,
   "css url()": 28,
-  "fetched by script": 33,
+  "fetched by script": 37,
   "webapp database / A2UI surface (read without a service worker)": 50,
   "download file (.csv opened by a plain link, outside the service worker)": 24,
   "fetched by browsers outside a service worker": 16,
