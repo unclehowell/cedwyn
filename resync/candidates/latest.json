@@ -1,14 +1,14 @@
 {
  "schema": "cedwyn-proposal/0.1.0",
  "kind": "catalogue_candidates_rolling_30d",
- "created": "2026-12-18",
+ "created": "2026-12-19",
  "note": "Add-only candidate list from the daily evidence resync (cedwyn#582). Nothing here is a catalogue record; no record ID is minted. Each item asks the spill / catalogue process whether a record should be added (catalogue-change PR). Existing records are never changed.",
  "counts": {
   "mail": 0,
-  "spill": 70,
+  "spill": 14,
   "online": 0,
   "labelled": 0,
-  "spill_pending": 195,
+  "spill_pending": 209,
   "catalogue_rows_checked": 2272
  },
  "spill_pending_ids": [
@@ -206,7 +206,21 @@
   "SP-00322",
   "SP-00323",
   "SP-00324",
-  "SP-00325"
+  "SP-00325",
+  "SP-00326",
+  "SP-00327",
+  "SP-00328",
+  "SP-00329",
+  "SP-00330",
+  "SP-00331",
+  "SP-00332",
+  "SP-00333",
+  "SP-00334",
+  "SP-00335",
+  "SP-00336",
+  "SP-00337",
+  "SP-00338",
+  "SP-00339"
  ],
  "items": [
   {
@@ -301,5 +315,5 @@
    "first_seen": "2026-12-04"
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
