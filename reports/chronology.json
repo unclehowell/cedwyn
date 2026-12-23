@@ -1,10 +1,10 @@
 {
  "version": "1.0.2",
  "rewrites": {
-  "generic-1547-lease": 33,
+  "generic-1547-lease": 43,
   "farm-1552-1988": 3,
   "d219-range-generic": 71,
-  "generic-1547-lease-art": 17,
+  "generic-1547-lease-art": 27,
   "the-phrase": 3,
   "line-of-title": 12,
   "written-record-1552": 13,
@@ -36,7 +36,7 @@
   "bute-cat-paren": 6,
   "cydwin-reported": 3
  },
- "files_changed": 112,
+ "files_changed": 126,
  "notices": 0,
  "notice_pages": []
 }

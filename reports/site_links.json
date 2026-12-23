@@ -1,7 +1,7 @@
 {
  "version": "1.1.0",
- "added_in_own_footer_or_before_agent_footer": 11261,
- "no_footer_left_alone": 2773,
+ "added_in_own_footer_or_before_agent_footer": 11263,
+ "no_footer_left_alone": 2772,
  "already": 0,
  "sample": [
   "index.html",
@@ -13,6 +13,7 @@
   "military/index.html",
   "terms/index.html",
   "kissed-frogs/index.html",
+  "kissed-frogs/local-names.html",
   "fb/index.html",
   "fb/about.html",
   "fb/friends.html",
@@ -22,7 +23,6 @@
   "fb/timeline.html",
   "peekaboo/index.html",
   "qa/index.html",
-  "nomenclature/index.html",
-  "research/index.html@page_id=947.html"
+  "nomenclature/index.html"
  ]
 }

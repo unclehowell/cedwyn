@@ -1,14 +1,13 @@
 {
- "pages": 6251,
+ "pages": 6250,
  "glossary_links": 16474,
- "name_links": 20405,
+ "name_links": 20401,
  "themes": {
   "accounts": 1,
   "argentina": 2,
   "argentina-3d": 1,
   "blog": 1,
   "caso": 1,
-  "chubut-h3": 1,
   "courtdrills": 1,
   "csscpsg": 2,
   "dartboard": 17,
@@ -24,7 +23,7 @@
   "gifts": 1,
   "hubspot": 1,
   "infographic": 2,
-  "kissed-frogs": 60,
+  "kissed-frogs": 61,
   "language-forensics": 1,
   "maps": 2,
   "meeting": 2,
@@ -42,7 +41,6 @@
   "review": 1,
   "self-assessment": 1,
   "settings": 1,
-  "spill": 1,
   "story": 3,
   "that-old-chestnut": 1,
   "theories": 1,
@@ -61,6 +59,6 @@
  "variants": 98,
  "public_variants": 82,
  "agents_link": "/academy/",
- "agent_blocks_hidden": 23540,
- "agent_pages": 11250
+ "agent_blocks_hidden": 23541,
+ "agent_pages": 11251
 }
