@@ -1,7 +1,7 @@
 {
- "pages": 6250,
- "glossary_links": 16474,
- "name_links": 20401,
+ "pages": 6253,
+ "glossary_links": 16475,
+ "name_links": 20421,
  "themes": {
   "accounts": 1,
   "argentina": 2,
@@ -34,7 +34,7 @@
   "patagonia": 1,
   "peekaboo": 1,
   "privacy": 1,
-  "projects": 156,
+  "projects": 159,
   "qa": 10,
   "records": 1,
   "research": 1354,
@@ -59,6 +59,6 @@
  "variants": 98,
  "public_variants": 82,
  "agents_link": "/academy/",
- "agent_blocks_hidden": 23541,
- "agent_pages": 11251
+ "agent_blocks_hidden": 23547,
+ "agent_pages": 11254
 }
