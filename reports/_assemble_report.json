@@ -27,9 +27,9 @@
   "maps": {
    "repo": "unclehowell/cedwyn-maps",
    "how": "repo:unclehowell/cedwyn-maps/public",
-   "files": 168,
+   "files": 169,
    "repo_branch": "main",
-   "repo_commit": "185805cd616214ab7a8038c1552b78c4001bcaa6",
+   "repo_commit": "efbbe3029d01a77906f828e1334c9553ae85fd5f",
    "output_dir": "public"
   },
   "chubut-h3": {
@@ -80,14 +80,6 @@
    "repo_commit": "d15387a3009ed0c341be95db5644e8f0fa1e2080",
    "output_dir": "public"
   },
-  "ebooks": {
-   "repo": "unclehowell/cedwyn-ebooks",
-   "how": "repo:unclehowell/cedwyn-ebooks/public",
-   "files": 317,
-   "repo_branch": "main",
-   "repo_commit": "c28206d2c547a13cd77d15d48ae9f56795645f83",
-   "output_dir": "public"
-  },
   "fb": {
    "repo": "unclehowell/cedwyn-fb",
    "how": "repo:unclehowell/cedwyn-fb/site",
@@ -96,12 +88,12 @@
    "repo_commit": "76cbad19a29ce03ec727d90900c41e798c492eb2",
    "output_dir": "site"
   },
-  "csscpsg": {
-   "repo": "unclehowell/cedwyn-csscpsg",
-   "how": "repo:unclehowell/cedwyn-csscpsg/public",
-   "files": 18,
+  "ebooks": {
+   "repo": "unclehowell/cedwyn-ebooks",
+   "how": "repo:unclehowell/cedwyn-ebooks/public",
+   "files": 325,
    "repo_branch": "main",
-   "repo_commit": "0f6dd079d00eae5f8b0f339eba9fd790f3c54190",
+   "repo_commit": "40989b27b8840877c4c7b2c52482580ee9dd18b0",
    "output_dir": "public"
   },
   "chess": {
@@ -120,12 +112,12 @@
    "repo_commit": "f71a713791bd2dd239f20376afac8ec68307fb1c",
    "output_dir": "public"
   },
-  "oldbill": {
-   "repo": "unclehowell/cedwyn-oldbill",
-   "how": "repo:unclehowell/cedwyn-oldbill/public",
-   "files": 5,
+  "csscpsg": {
+   "repo": "unclehowell/cedwyn-csscpsg",
+   "how": "repo:unclehowell/cedwyn-csscpsg/public",
+   "files": 18,
    "repo_branch": "main",
-   "repo_commit": "2670ee8179ec016f220d05ab8472e1c13b406280",
+   "repo_commit": "0f6dd079d00eae5f8b0f339eba9fd790f3c54190",
    "output_dir": "public"
   },
   "fcg": {
@@ -135,6 +127,14 @@
    "repo_branch": "main",
    "repo_commit": "08756a20c4ff7ec1540a83073c1aa32d7cf48931",
    "output_dir": "."
+  },
+  "oldbill": {
+   "repo": "unclehowell/cedwyn-oldbill",
+   "how": "repo:unclehowell/cedwyn-oldbill/public",
+   "files": 5,
+   "repo_branch": "main",
+   "repo_commit": "2670ee8179ec016f220d05ab8472e1c13b406280",
+   "output_dir": "public"
   },
   "accounts": {
    "repo": "unclehowell/cedwyn-accounts",
@@ -184,14 +184,6 @@
    "repo_commit": "2dd78ea103c63cb314b4d2705100773e3ec5927b",
    "output_dir": "."
   },
-  "meeting": {
-   "repo": "unclehowell/cedwyn-meeting",
-   "how": "repo:unclehowell/cedwyn-meeting/static/2026-10-22",
-   "files": 22,
-   "repo_branch": "main",
-   "repo_commit": "ce5ea88eca69ff2941c6022da9d14cd27900c98b",
-   "output_dir": "static/2026-10-22"
-  },
   "qa": {
    "repo": "unclehowell/cedwyn-qa",
    "how": "repo:unclehowell/cedwyn-qa/root",
@@ -201,13 +193,13 @@
    "output_dir": ".",
    "overlay": "static/qa"
   },
-  "chat": {
-   "repo": "unclehowell/cedwyn-chat",
-   "how": "repo:unclehowell/cedwyn-chat/root",
-   "files": 8,
+  "meeting": {
+   "repo": "unclehowell/cedwyn-meeting",
+   "how": "repo:unclehowell/cedwyn-meeting/static/2026-10-22",
+   "files": 22,
    "repo_branch": "main",
-   "repo_commit": "6b7482dab1056c2239fff19d5819636d9a8b9e32",
-   "output_dir": "."
+   "repo_commit": "ce5ea88eca69ff2941c6022da9d14cd27900c98b",
+   "output_dir": "static/2026-10-22"
   },
   "projects": {
    "repo": "unclehowell/cedwyn-projects",
@@ -222,6 +214,14 @@
     "stderr_tail": ""
    },
    "output_dir": "projects/public"
+  },
+  "chat": {
+   "repo": "unclehowell/cedwyn-chat",
+   "how": "repo:unclehowell/cedwyn-chat/root",
+   "files": 8,
+   "repo_branch": "main",
+   "repo_commit": "6b7482dab1056c2239fff19d5819636d9a8b9e32",
+   "output_dir": "."
   },
   "watchtower": {
    "repo": "unclehowell/cedwyn-watchtower",
@@ -247,6 +247,17 @@
    "repo_commit": "a31ef23520c42035d7935126f6a8e283f47f01a7",
    "output_dir": "public"
   },
+  "email": {
+   "repo": "unclehowell/cedwyn-emails",
+   "how": "worker-crawl:https://email.bucklerfamily.estate/",
+   "files": 1,
+   "repo_branch": "main",
+   "repo_commit": "a31ef23520c42035d7935126f6a8e283f47f01a7",
+   "output_dir": ".",
+   "output_missing_index": ".",
+   "worker_url": "https://email.bucklerfamily.estate/",
+   "rendered_from": "declared live Worker endpoint; verify Worker deployment provenance separately"
+  },
   "estate": {
    "repo": "unclehowell/cedwyn-estate",
    "how": "repo:unclehowell/cedwyn-estate/root",
@@ -255,16 +266,18 @@
    "repo_commit": "8d0db39dec98e430bd8fb09ec3f73fab2e652541",
    "output_dir": "."
   },
-  "email": {
-   "repo": "unclehowell/cedwyn-emails",
-   "how": "worker-crawl:https://cedwyn.bucklerfamily.estate/email/",
-   "files": 1,
+  "docs": {
+   "repo": "unclehowell/cedwyn-docs",
+   "how": "build failed (exit 1)",
+   "files": 0,
    "repo_branch": "main",
-   "repo_commit": "a31ef23520c42035d7935126f6a8e283f47f01a7",
-   "output_dir": ".",
-   "output_missing_index": ".",
-   "worker_url": "https://cedwyn.bucklerfamily.estate/email/",
-   "rendered_from": "declared live Worker endpoint; verify Worker deployment provenance separately"
+   "repo_commit": "e88665a6546db466060a6df12f57e214b222c2bd",
+   "build": {
+    "command": "python3 -m pip install --quiet --break-system-packages -r requirements.txt && python3 _theme-docs/build.py",
+    "rc": 1,
+    "stdout_tail": "[docs] RULE ghf_legalwiki/pye_v_buckler: folder names must be <id>_<id> in lowercase letters and digits\n[docs] RULE ghf_legalwiki/pye_v_buckler: banned word \"says\" in the text\n",
+    "stderr_tail": "2 rule problem(s); see DOCS-STANDARD.md\n"
+   }
   },
   "directory": {
    "repo": "unclehowell/cedwyn-directory",
@@ -284,13 +297,13 @@
   },
   "dartboard": {
    "repo": "unclehowell/cedwyn-dartboard",
-   "how": "worker-crawl:https://cedwyn.bucklerfamily.estate/wayback/go/?u=https%3A%2F%2Fdartboard.righteous.workers.dev%2F",
+   "how": "worker-crawl:https://dartboard.righteous.workers.dev/",
    "files": 7,
    "repo_branch": "main",
-   "repo_commit": "ab8e37388d428726ed67bc0818343fd36cae16bb",
+   "repo_commit": "4a0522c448ac5a9d3868ceeb2727d8f5986dbd17",
    "output_dir": ".",
    "output_missing_index": ".",
-   "worker_url": "https://cedwyn.bucklerfamily.estate/wayback/go/?u=https%3A%2F%2Fdartboard.righteous.workers.dev%2F",
+   "worker_url": "https://dartboard.righteous.workers.dev/",
    "rendered_from": "declared live Worker endpoint; verify Worker deployment provenance separately"
   },
   "cyberspace": {
@@ -306,8 +319,16 @@
    "how": "repo:unclehowell/cedwyn-argentina-3d/root",
    "files": 45,
    "repo_branch": "main",
-   "repo_commit": "76c5906d85e13451249c160caacff0a275bc03b4",
+   "repo_commit": "08c39fbfdabda4d3d1c4a214aec0824dbeb61757",
    "output_dir": "."
+  },
+  "shop": {
+   "repo": "unclehowell/cedwyn-shop",
+   "how": "repo:unclehowell/cedwyn-shop/public",
+   "files": 77,
+   "repo_branch": "main",
+   "repo_commit": "abeed22e243292925cf32887851d1f1f2ef5e88a",
+   "output_dir": "public"
   },
   "story": {
    "repo": "unclehowell/cedwyn-story",
@@ -318,18 +339,10 @@
    "build": {
     "command": "(npm ci --no-audit --no-fund || npm install --no-audit --no-fund) && npm run build",
     "rc": 0,
-    "stdout_tail": "\nadded 67 packages in 9s\n\n> bpvsbuckler@0.1.1 build\n> vite build\n\n\u001b[36mvite v5.4.21 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m\u2713\u001b[39m 35 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                \u001b[39m\u001b[1m\u001b[2m  3.49 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   1.40 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[35mmain-BybMKBdS.css  \u001b[39m\u001b[1m\u001b[2m 30.18 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   6.88 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-Yz4I5QJe.js  \u001b[39m\u001b[1m\u001b[33m807.04 kB\u001b[39m\u001b[22m\u001b[2m \u2502 gzip: 187.32 kB\u001b[22m\n\u001b[32m\u2713 built in 2.62s\u001b[39m\nCopied storyboard media into dist/media\n",
-    "stderr_tail": "npm error code EUSAGE\nnpm error\nnpm error The `npm ci` command can only install with an existing package-lock.json or\nnpm error npm-shrinkwrap.json with lockfileVersion >= 1. Run an install with npm@5 or\nnpm error later to generate a package-lock.json file, then try again.\nnpm error\nnpm error Clean install a project\nnpm error\nnpm error Usage:\nnpm error npm ci\nnpm error\nnpm error Options:\nnpm error [--install-strategy <hoisted|nested|shallow|linked>] [--legacy-bundling]\nnpm error [--global-style] [--omit <dev|optional|peer> [--omit <dev|optional|peer> ...]]\nnpm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]\nnpm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts] [--no-audit]\nnpm error [--no-bin-links] [--no-fund] [--dry-run]\nnpm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]\nnpm error [-ws|--workspaces] [--include-workspace-root] [--install-links]\nnpm error\nnpm error aliases: clean-install, ic, install-clean, isntall-clean\nnpm error\nnpm error Run \"npm help ci\" for more info\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T11_51_40_317Z-debug-0.log\n\u001b[33m\n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rollupOptions.output.manualChunks to improve chunking: https://cedwyn.bucklerfamily.estate/wayback/go/?u=https%3A%2F%2Frollupjs.org%2Fconfiguration-options%2F%23output-manualchunks\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m\n"
+    "stdout_tail": "\nadded 67 packages in 11s\n\n> bpvsbuckler@0.1.1 build\n> vite build\n\n\u001b[36mvite v5.4.21 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m\u2713\u001b[39m 35 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                \u001b[39m\u001b[1m\u001b[2m  3.49 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   1.40 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[35mmain-BybMKBdS.css  \u001b[39m\u001b[1m\u001b[2m 30.18 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   6.88 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-Yz4I5QJe.js  \u001b[39m\u001b[1m\u001b[33m807.04 kB\u001b[39m\u001b[22m\u001b[2m \u2502 gzip: 187.32 kB\u001b[22m\n\u001b[32m\u2713 built in 1.64s\u001b[39m\nCopied storyboard media into dist/media\n",
+    "stderr_tail": "npm error code EUSAGE\nnpm error\nnpm error The `npm ci` command can only install with an existing package-lock.json or\nnpm error npm-shrinkwrap.json with lockfileVersion >= 1. Run an install with npm@5 or\nnpm error later to generate a package-lock.json file, then try again.\nnpm error\nnpm error Clean install a project\nnpm error\nnpm error Usage:\nnpm error npm ci\nnpm error\nnpm error Options:\nnpm error [--install-strategy <hoisted|nested|shallow|linked>] [--legacy-bundling]\nnpm error [--global-style] [--omit <dev|optional|peer> [--omit <dev|optional|peer> ...]]\nnpm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]\nnpm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts] [--no-audit]\nnpm error [--no-bin-links] [--no-fund] [--dry-run]\nnpm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]\nnpm error [-ws|--workspaces] [--include-workspace-root] [--install-links]\nnpm error\nnpm error aliases: clean-install, ic, install-clean, isntall-clean\nnpm error\nnpm error Run \"npm help ci\" for more info\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-27T04_48_39_897Z-debug-0.log\n\u001b[33m\n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m\n"
    },
    "output_dir": "static/bpvsbuckler/dist"
-  },
-  "shop": {
-   "repo": "unclehowell/cedwyn-shop",
-   "how": "repo:unclehowell/cedwyn-shop/public",
-   "files": 77,
-   "repo_branch": "main",
-   "repo_commit": "abeed22e243292925cf32887851d1f1f2ef5e88a",
-   "output_dir": "public"
   },
   "documentary": {
    "repo": "unclehowell/cedwyn-documentary",
@@ -355,22 +368,6 @@
    "repo_commit": "fbc3c512354eae42647e07a492576f0c403a7f44",
    "output_dir": "public"
   },
-  "wales": {
-   "repo": "unclehowell/cedwyn-wales-3d",
-   "how": "repo:unclehowell/cedwyn-wales-3d/root",
-   "files": 629,
-   "repo_branch": "main",
-   "repo_commit": "6429ff8448fe41893708e2600b2d0504d140093a",
-   "output_dir": "."
-  },
-  "terrain": {
-   "repo": "unclehowell/cedwyn-wales-3d",
-   "how": "repo:unclehowell/cedwyn-wales-3d/root",
-   "files": 629,
-   "repo_branch": "main",
-   "repo_commit": "6429ff8448fe41893708e2600b2d0504d140093a",
-   "output_dir": "."
-  },
   "that-old-chestnut": {
    "repo": "unclehowell/cedwyn-that-old-chestnut",
    "how": "repo:unclehowell/cedwyn-that-old-chestnut/public",
@@ -378,6 +375,14 @@
    "repo_branch": "main",
    "repo_commit": "2fc47433cdbc4864f3cb764016b4b96e09059008",
    "output_dir": "public"
+  },
+  "wales": {
+   "repo": "unclehowell/cedwyn-wales-3d",
+   "how": "repo:unclehowell/cedwyn-wales-3d/root",
+   "files": 631,
+   "repo_branch": "main",
+   "repo_commit": "3d13f654df86b12f9e05b21000fbf4cc4a2ae509",
+   "output_dir": "."
   },
   "forensic": {
    "repo": "unclehowell/cedwyn-forensic",
@@ -394,6 +399,14 @@
    "repo_branch": "main",
    "repo_commit": "e5398ab75168e0daee02ea0176afd7c43dde689d",
    "output_dir": "public"
+  },
+  "terrain": {
+   "repo": "unclehowell/cedwyn-wales-3d",
+   "how": "repo:unclehowell/cedwyn-wales-3d/root",
+   "files": 631,
+   "repo_branch": "main",
+   "repo_commit": "3d13f654df86b12f9e05b21000fbf4cc4a2ae509",
+   "output_dir": "."
   },
   "blog": {
    "repo": "unclehowell/cedwyn-blog",
@@ -419,6 +432,14 @@
    "repo_commit": "cef70cbc4867f4fc8e5ea7b8ea1f0fbddc891252",
    "output_dir": "public"
   },
+  "nft-art": {
+   "repo": "unclehowell/cedwyn-nft-art",
+   "how": "repo:unclehowell/cedwyn-nft-art/public",
+   "files": 476,
+   "repo_branch": "main",
+   "repo_commit": "6ed235e6ce23a08a0fbe0d575086b2cddbcaf715",
+   "output_dir": "public"
+  },
   "releases": {
    "repo": "unclehowell/cedwyn-releases",
    "how": "repo:unclehowell/cedwyn-releases/root",
@@ -435,14 +456,6 @@
    "repo_commit": "f2827859d6852358b0da8a2ff79840bf5f41c9ef",
    "output_dir": "public"
   },
-  "nft-art": {
-   "repo": "unclehowell/cedwyn-nft-art",
-   "how": "repo:unclehowell/cedwyn-nft-art/public",
-   "files": 476,
-   "repo_branch": "main",
-   "repo_commit": "6ed235e6ce23a08a0fbe0d575086b2cddbcaf715",
-   "output_dir": "public"
-  },
   "language-forensics": {
    "repo": "unclehowell/coming-soon-57",
    "how": "repo:unclehowell/coming-soon-57/root",
@@ -454,9 +467,9 @@
   "theories": {
    "repo": "unclehowell/cedwyn-theories",
    "how": "repo:unclehowell/cedwyn-theories/root",
-   "files": 12,
+   "files": 15,
    "repo_branch": "main",
-   "repo_commit": "2e1728d45b9e2c017a18da678db26935b9ab0d9c",
+   "repo_commit": "5aa281fa3d1456730dd679022e14faa4878b1a2f",
    "output_dir": "."
   },
   "peekaboo": {
@@ -467,13 +480,13 @@
    "repo_commit": "f4b13e741d5155cf381a4b12d033aac7deb99142",
    "output_dir": "."
   },
-  "bloculous": {
-   "repo": "unclehowell/cedwyn-bloculous",
-   "how": "repo:unclehowell/cedwyn-bloculous/root",
-   "files": 18,
+  "molt": {
+   "repo": "unclehowell/cedwyn-molt",
+   "how": "repo:unclehowell/cedwyn-molt/public",
+   "files": 3,
    "repo_branch": "main",
-   "repo_commit": "dae3e42bb752db1ee060140297691a295582dae3",
-   "output_dir": "."
+   "repo_commit": "d12056bb010d3a1fac6be7229c2aaea08c0f2e3e",
+   "output_dir": "public"
   },
   "gifts": {
    "repo": "unclehowell/cedwyn-gifts",
@@ -483,20 +496,12 @@
    "repo_commit": "4d8c900937e86e14b97123322624a3046b5a9cd5",
    "output_dir": "public"
   },
-  "molt": {
-   "repo": "unclehowell/cedwyn-molt",
-   "how": "repo:unclehowell/cedwyn-molt/public",
-   "files": 3,
+  "bloculous": {
+   "repo": "unclehowell/cedwyn-bloculous",
+   "how": "repo:unclehowell/cedwyn-bloculous/root",
+   "files": 18,
    "repo_branch": "main",
-   "repo_commit": "d12056bb010d3a1fac6be7229c2aaea08c0f2e3e",
-   "output_dir": "public"
-  },
-  "military": {
-   "repo": "unclehowell/cedwyn-military",
-   "how": "repo:unclehowell/cedwyn-military/root",
-   "files": 8,
-   "repo_branch": "main",
-   "repo_commit": "171be36bcb7b1f6b37e8ca240d916ce680ad0563",
+   "repo_commit": "dae3e42bb752db1ee060140297691a295582dae3",
    "output_dir": "."
   },
   "erp": {
@@ -507,19 +512,13 @@
    "repo_commit": "48f76a085b707f9bfd7a0f564f2574a7cb22bfbc",
    "output_dir": "public"
   },
-  "docs": {
-   "repo": "unclehowell/cedwyn-docs",
-   "how": "repo:unclehowell/cedwyn-docs/public",
-   "files": 9469,
+  "military": {
+   "repo": "unclehowell/cedwyn-military",
+   "how": "repo:unclehowell/cedwyn-military/root",
+   "files": 8,
    "repo_branch": "main",
-   "repo_commit": "190d2929cbd0d0b061e4f83f00beee11f80f9f6e",
-   "build": {
-    "command": "python3 -m pip install --quiet --break-system-packages -r requirements.txt && python3 _theme-docs/build.py",
-    "rc": 0,
-    "stdout_tail": "ureidentitymap [en] html\n[docs] ghf_wiki/tc_nomenclatureregister [en] html\n[docs] ghf_wiki/tc_parcelanomenclature [en] html\n[docs] ghf_wiki/tc_parcelbnomenclature [en] html\n[docs] ghf_wiki/tc_thetightrope [en] html\n[docs] ghf_wiki/tc_thetwoparcels [en] html\n[docs] ghf_wiki/tc_toplevelunderstandingwilliamsparcelatitl [en] html\n[docs] ghf_wiki/tc_wholefarmnomenclature [en] html\n[docs] ghf_wiki/tc_woodland [en] html\n[docs] ghf_wiki/tl_disclosureescalationmap [en] html\n[docs] ghf_wiki/tl_forensicmasterchronology6october2026 [en] html\n[docs] ghf_wiki/tl_forensicmasterchronologyauthoritativecor [en] html\n[docs] ghf_wiki/tl_recordsaccesschronology [en] html\n[docs] ghf_wiki/tl_reorg [en] html\n[docs] ghf_wiki/tl_sourceconflictsregister [en] html\n[docs] ghf_wiki/tl_threepartparcelaforensicscopetitleassess [en] html\n[docs] ghf_wiki/tl_threepartsofparceladivergentchronologies [en] html\n[docs] ghf_wiki/tl_timeline [en] html\n[docs] ghf_wiki/tl_twomarybucklersnameidentitytimeline [en] html\n[docs] ghf_wiki/tl_update20260930 [en] html\n[docs] done: 1045 document(s), 1047 HTML language build(s), 4 archived PDF link(s), 1019 current PDF link(s) -> /home/runner/work/cedwyn/cedwyn/split_tmp_docs/public\n",
-    "stderr_tail": ""
-   },
-   "output_dir": "public"
+   "repo_commit": "171be36bcb7b1f6b37e8ca240d916ce680ad0563",
+   "output_dir": "."
   }
  },
  "records": {
@@ -552,7 +551,7 @@
   "bytes": 1135309,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-tithe-h3",
   "repo_branch": "main",
   "repo_commit": "153357d69c50e52260794021cc14a95f9e3524de",
@@ -560,14 +559,14 @@
  },
  "maps": {
   "how": "repo:unclehowell/cedwyn-maps/public",
-  "files": 168,
-  "bytes": 38409387,
+  "files": 169,
+  "bytes": 38419582,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 3,
   "split_repo": "unclehowell/cedwyn-maps",
   "repo_branch": "main",
-  "repo_commit": "185805cd616214ab7a8038c1552b78c4001bcaa6",
+  "repo_commit": "efbbe3029d01a77906f828e1334c9553ae85fd5f",
   "output_dir": "public"
  },
  "chubut-h3": {
@@ -576,7 +575,7 @@
   "bytes": 503737,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-chubut-h3",
   "repo_branch": "main",
   "repo_commit": "409ef75277de1e303bfd74fcefb35cbf7ef45a54",
@@ -588,7 +587,7 @@
   "bytes": 133544079,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 3,
+  "secs": 4,
   "split_repo": "unclehowell/cedwyn-wiki",
   "repo_branch": "main",
   "repo_commit": "0e4e1bb7b13d599918fea9389d00ff860b79e7f9",
@@ -600,7 +599,7 @@
   "bytes": 25919,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-cloudflare",
   "repo_branch": "main",
   "repo_commit": "e4dbceff98219e73020bc4f3893ab91e9a13a1b8",
@@ -612,7 +611,7 @@
   "bytes": 31948,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-analytics",
   "repo_branch": "main",
   "repo_commit": "3ccce77aa513c71d332b72e94d6f6f3d0b430981",
@@ -624,7 +623,7 @@
   "bytes": 90456,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-spill",
   "repo_branch": "main",
   "repo_commit": "5a963e70c94145df98bf1332ac148c31e4068444",
@@ -644,22 +643,10 @@
   "bytes": 8787774,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-infographic",
   "repo_branch": "main",
   "repo_commit": "d15387a3009ed0c341be95db5644e8f0fa1e2080",
-  "output_dir": "public"
- },
- "ebooks": {
-  "how": "repo:unclehowell/cedwyn-ebooks/public",
-  "files": 317,
-  "bytes": 17594069,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 2,
-  "split_repo": "unclehowell/cedwyn-ebooks",
-  "repo_branch": "main",
-  "repo_commit": "c28206d2c547a13cd77d15d48ae9f56795645f83",
   "output_dir": "public"
  },
  "fb": {
@@ -674,16 +661,16 @@
   "repo_commit": "76cbad19a29ce03ec727d90900c41e798c492eb2",
   "output_dir": "site"
  },
- "csscpsg": {
-  "how": "repo:unclehowell/cedwyn-csscpsg/public",
-  "files": 18,
-  "bytes": 656603,
+ "ebooks": {
+  "how": "repo:unclehowell/cedwyn-ebooks/public",
+  "files": 325,
+  "bytes": 17950884,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
-  "split_repo": "unclehowell/cedwyn-csscpsg",
+  "secs": 2,
+  "split_repo": "unclehowell/cedwyn-ebooks",
   "repo_branch": "main",
-  "repo_commit": "0f6dd079d00eae5f8b0f339eba9fd790f3c54190",
+  "repo_commit": "40989b27b8840877c4c7b2c52482580ee9dd18b0",
   "output_dir": "public"
  },
  "chess": {
@@ -710,16 +697,16 @@
   "repo_commit": "f71a713791bd2dd239f20376afac8ec68307fb1c",
   "output_dir": "public"
  },
- "oldbill": {
-  "how": "repo:unclehowell/cedwyn-oldbill/public",
-  "files": 5,
-  "bytes": 41858,
+ "csscpsg": {
+  "how": "repo:unclehowell/cedwyn-csscpsg/public",
+  "files": 18,
+  "bytes": 656603,
   "has_index": true,
   "dropped_over_24MB": [],
   "secs": 1,
-  "split_repo": "unclehowell/cedwyn-oldbill",
+  "split_repo": "unclehowell/cedwyn-csscpsg",
   "repo_branch": "main",
-  "repo_commit": "2670ee8179ec016f220d05ab8472e1c13b406280",
+  "repo_commit": "0f6dd079d00eae5f8b0f339eba9fd790f3c54190",
   "output_dir": "public"
  },
  "fcg": {
@@ -728,11 +715,23 @@
   "bytes": 2960129,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-fcg",
   "repo_branch": "main",
   "repo_commit": "08756a20c4ff7ec1540a83073c1aa32d7cf48931",
   "output_dir": "."
+ },
+ "oldbill": {
+  "how": "repo:unclehowell/cedwyn-oldbill/public",
+  "files": 5,
+  "bytes": 41858,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 2,
+  "split_repo": "unclehowell/cedwyn-oldbill",
+  "repo_branch": "main",
+  "repo_commit": "2670ee8179ec016f220d05ab8472e1c13b406280",
+  "output_dir": "public"
  },
  "accounts": {
   "how": "repo:unclehowell/cedwyn-accounts/public",
@@ -740,7 +739,7 @@
   "bytes": 248667,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-accounts",
   "repo_branch": "main",
   "repo_commit": "269c9377fe89a164151be2d736436038b36e9007",
@@ -752,7 +751,7 @@
   "bytes": 271697,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-authorities",
   "repo_branch": "main",
   "repo_commit": "4afc6dea4cf76f4700fe24814a9b08150c11deef",
@@ -764,7 +763,7 @@
   "bytes": 178382,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-wdtk",
   "repo_branch": "main",
   "repo_commit": "37ac7760b3092052a780ecfc6e1e803ec55ed2f4",
@@ -776,11 +775,23 @@
   "bytes": 33890,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-review",
   "repo_branch": "main",
   "repo_commit": "3f7621fb1a5097c995eb135cc22eebec186129b8",
   "output_dir": "."
+ },
+ "wayback": {
+  "how": "repo:unclehowell/cedwyn-wayback/wayback",
+  "files": 6250,
+  "bytes": 943368021,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 12,
+  "split_repo": "unclehowell/cedwyn-wayback",
+  "repo_branch": "main",
+  "repo_commit": "e2e1c3b296ad463fd7b3460135c09d7f8f1cde32",
+  "output_dir": "wayback"
  },
  "_snapshot": {
   "research": {
@@ -801,18 +812,6 @@
   "dropped_over_24MB": [],
   "secs": 2
  },
- "wayback": {
-  "how": "repo:unclehowell/cedwyn-wayback/wayback",
-  "files": 6250,
-  "bytes": 943368021,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 11,
-  "split_repo": "unclehowell/cedwyn-wayback",
-  "repo_branch": "main",
-  "repo_commit": "e2e1c3b296ad463fd7b3460135c09d7f8f1cde32",
-  "output_dir": "wayback"
- },
  "app": {
   "how": "repo:unclehowell/cedwyn-app/root",
   "files": 24,
@@ -824,6 +823,19 @@
   "repo_branch": "main",
   "repo_commit": "2dd78ea103c63cb314b4d2705100773e3ec5927b",
   "output_dir": "."
+ },
+ "qa": {
+  "how": "repo:unclehowell/cedwyn-qa/root",
+  "files": 796,
+  "bytes": 71476998,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 3,
+  "split_repo": "unclehowell/cedwyn-qa",
+  "repo_branch": "main",
+  "repo_commit": "11129e38ee052efeea85945039ae960d4a58820d",
+  "output_dir": ".",
+  "overlay": "static/qa"
  },
  "meeting": {
   "how": "repo:unclehowell/cedwyn-meeting/static/2026-10-22",
@@ -837,31 +849,6 @@
   "repo_commit": "ce5ea88eca69ff2941c6022da9d14cd27900c98b",
   "output_dir": "static/2026-10-22"
  },
- "qa": {
-  "how": "repo:unclehowell/cedwyn-qa/root",
-  "files": 796,
-  "bytes": 71476998,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 4,
-  "split_repo": "unclehowell/cedwyn-qa",
-  "repo_branch": "main",
-  "repo_commit": "11129e38ee052efeea85945039ae960d4a58820d",
-  "output_dir": ".",
-  "overlay": "static/qa"
- },
- "chat": {
-  "how": "repo:unclehowell/cedwyn-chat/root",
-  "files": 8,
-  "bytes": 42110,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 1,
-  "split_repo": "unclehowell/cedwyn-chat",
-  "repo_branch": "main",
-  "repo_commit": "6b7482dab1056c2239fff19d5819636d9a8b9e32",
-  "output_dir": "."
- },
  "_split_build_logs": {
   "projects": {
    "command": "node projects/check.mjs",
@@ -869,17 +856,17 @@
    "stdout_tail": "theme {\"seen\":182,\"changed\":1}\nestate {\"files\":183,\"changed\":1,\"local\":0,\"plain\":0,\"text\":0,\"posts\":true,\"home\":false}\nghf-lang+boot 162\ncedwyn-wikilinks 180\nebook-cta 164\nprojects check ok: 199 files\n",
    "stderr_tail": ""
   },
+  "docs": {
+   "command": "python3 -m pip install --quiet --break-system-packages -r requirements.txt && python3 _theme-docs/build.py",
+   "rc": 1,
+   "stdout_tail": "[docs] RULE ghf_legalwiki/pye_v_buckler: folder names must be <id>_<id> in lowercase letters and digits\n[docs] RULE ghf_legalwiki/pye_v_buckler: banned word \"says\" in the text\n",
+   "stderr_tail": "2 rule problem(s); see DOCS-STANDARD.md\n"
+  },
   "story": {
    "command": "(npm ci --no-audit --no-fund || npm install --no-audit --no-fund) && npm run build",
    "rc": 0,
-   "stdout_tail": "\nadded 67 packages in 9s\n\n> bpvsbuckler@0.1.1 build\n> vite build\n\n\u001b[36mvite v5.4.21 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m\u2713\u001b[39m 35 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                \u001b[39m\u001b[1m\u001b[2m  3.49 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   1.40 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[35mmain-BybMKBdS.css  \u001b[39m\u001b[1m\u001b[2m 30.18 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   6.88 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-Yz4I5QJe.js  \u001b[39m\u001b[1m\u001b[33m807.04 kB\u001b[39m\u001b[22m\u001b[2m \u2502 gzip: 187.32 kB\u001b[22m\n\u001b[32m\u2713 built in 2.62s\u001b[39m\nCopied storyboard media into dist/media\n",
-   "stderr_tail": "npm error code EUSAGE\nnpm error\nnpm error The `npm ci` command can only install with an existing package-lock.json or\nnpm error npm-shrinkwrap.json with lockfileVersion >= 1. Run an install with npm@5 or\nnpm error later to generate a package-lock.json file, then try again.\nnpm error\nnpm error Clean install a project\nnpm error\nnpm error Usage:\nnpm error npm ci\nnpm error\nnpm error Options:\nnpm error [--install-strategy <hoisted|nested|shallow|linked>] [--legacy-bundling]\nnpm error [--global-style] [--omit <dev|optional|peer> [--omit <dev|optional|peer> ...]]\nnpm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]\nnpm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts] [--no-audit]\nnpm error [--no-bin-links] [--no-fund] [--dry-run]\nnpm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]\nnpm error [-ws|--workspaces] [--include-workspace-root] [--install-links]\nnpm error\nnpm error aliases: clean-install, ic, install-clean, isntall-clean\nnpm error\nnpm error Run \"npm help ci\" for more info\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T11_51_40_317Z-debug-0.log\n\u001b[33m\n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rollupOptions.output.manualChunks to improve chunking: https://cedwyn.bucklerfamily.estate/wayback/go/?u=https%3A%2F%2Frollupjs.org%2Fconfiguration-options%2F%23output-manualchunks\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m\n"
-  },
-  "docs": {
-   "command": "python3 -m pip install --quiet --break-system-packages -r requirements.txt && python3 _theme-docs/build.py",
-   "rc": 0,
-   "stdout_tail": "ureidentitymap [en] html\n[docs] ghf_wiki/tc_nomenclatureregister [en] html\n[docs] ghf_wiki/tc_parcelanomenclature [en] html\n[docs] ghf_wiki/tc_parcelbnomenclature [en] html\n[docs] ghf_wiki/tc_thetightrope [en] html\n[docs] ghf_wiki/tc_thetwoparcels [en] html\n[docs] ghf_wiki/tc_toplevelunderstandingwilliamsparcelatitl [en] html\n[docs] ghf_wiki/tc_wholefarmnomenclature [en] html\n[docs] ghf_wiki/tc_woodland [en] html\n[docs] ghf_wiki/tl_disclosureescalationmap [en] html\n[docs] ghf_wiki/tl_forensicmasterchronology6october2026 [en] html\n[docs] ghf_wiki/tl_forensicmasterchronologyauthoritativecor [en] html\n[docs] ghf_wiki/tl_recordsaccesschronology [en] html\n[docs] ghf_wiki/tl_reorg [en] html\n[docs] ghf_wiki/tl_sourceconflictsregister [en] html\n[docs] ghf_wiki/tl_threepartparcelaforensicscopetitleassess [en] html\n[docs] ghf_wiki/tl_threepartsofparceladivergentchronologies [en] html\n[docs] ghf_wiki/tl_timeline [en] html\n[docs] ghf_wiki/tl_twomarybucklersnameidentitytimeline [en] html\n[docs] ghf_wiki/tl_update20260930 [en] html\n[docs] done: 1045 document(s), 1047 HTML language build(s), 4 archived PDF link(s), 1019 current PDF link(s) -> /home/runner/work/cedwyn/cedwyn/split_tmp_docs/public\n",
-   "stderr_tail": ""
+   "stdout_tail": "\nadded 67 packages in 11s\n\n> bpvsbuckler@0.1.1 build\n> vite build\n\n\u001b[36mvite v5.4.21 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m\u2713\u001b[39m 35 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                \u001b[39m\u001b[1m\u001b[2m  3.49 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   1.40 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[35mmain-BybMKBdS.css  \u001b[39m\u001b[1m\u001b[2m 30.18 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   6.88 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-Yz4I5QJe.js  \u001b[39m\u001b[1m\u001b[33m807.04 kB\u001b[39m\u001b[22m\u001b[2m \u2502 gzip: 187.32 kB\u001b[22m\n\u001b[32m\u2713 built in 1.64s\u001b[39m\nCopied storyboard media into dist/media\n",
+   "stderr_tail": "npm error code EUSAGE\nnpm error\nnpm error The `npm ci` command can only install with an existing package-lock.json or\nnpm error npm-shrinkwrap.json with lockfileVersion >= 1. Run an install with npm@5 or\nnpm error later to generate a package-lock.json file, then try again.\nnpm error\nnpm error Clean install a project\nnpm error\nnpm error Usage:\nnpm error npm ci\nnpm error\nnpm error Options:\nnpm error [--install-strategy <hoisted|nested|shallow|linked>] [--legacy-bundling]\nnpm error [--global-style] [--omit <dev|optional|peer> [--omit <dev|optional|peer> ...]]\nnpm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]\nnpm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts] [--no-audit]\nnpm error [--no-bin-links] [--no-fund] [--dry-run]\nnpm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]\nnpm error [-ws|--workspaces] [--include-workspace-root] [--install-links]\nnpm error\nnpm error aliases: clean-install, ic, install-clean, isntall-clean\nnpm error\nnpm error Run \"npm help ci\" for more info\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-27T04_48_39_897Z-debug-0.log\n\u001b[33m\n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m\n"
   }
  },
  "projects": {
@@ -900,13 +887,25 @@
   },
   "output_dir": "projects/public"
  },
+ "chat": {
+  "how": "repo:unclehowell/cedwyn-chat/root",
+  "files": 8,
+  "bytes": 42110,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 1,
+  "split_repo": "unclehowell/cedwyn-chat",
+  "repo_branch": "main",
+  "repo_commit": "6b7482dab1056c2239fff19d5819636d9a8b9e32",
+  "output_dir": "."
+ },
  "watchtower": {
   "how": "repo:unclehowell/cedwyn-watchtower/public",
   "files": 19,
   "bytes": 1174699,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-watchtower",
   "repo_branch": "main",
   "repo_commit": "d672245bc03d77cca8907fa4a3524f2ba119d98c",
@@ -936,32 +935,49 @@
   "repo_commit": "a31ef23520c42035d7935126f6a8e283f47f01a7",
   "output_dir": "public"
  },
+ "email": {
+  "how": "worker-crawl:https://email.bucklerfamily.estate/",
+  "files": 1,
+  "bytes": 30344,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 3,
+  "split_repo": "unclehowell/cedwyn-emails",
+  "repo_branch": "main",
+  "repo_commit": "a31ef23520c42035d7935126f6a8e283f47f01a7",
+  "output_dir": ".",
+  "output_missing_index": ".",
+  "worker_url": "https://email.bucklerfamily.estate/",
+  "rendered_from": "declared live Worker endpoint; verify Worker deployment provenance separately"
+ },
  "estate": {
   "how": "repo:unclehowell/cedwyn-estate/root",
   "files": 4,
   "bytes": 1162,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-estate",
   "repo_branch": "main",
   "repo_commit": "8d0db39dec98e430bd8fb09ec3f73fab2e652541",
   "output_dir": "."
  },
- "email": {
-  "how": "worker-crawl:https://cedwyn.bucklerfamily.estate/email/",
-  "files": 1,
-  "bytes": 30344,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 2,
-  "split_repo": "unclehowell/cedwyn-emails",
+ "docs": {
+  "how": "split-repo-failed",
+  "files": 0,
+  "bytes": 0,
+  "has_index": false,
+  "error": "build failed (exit 1)",
+  "secs": 19,
+  "split_repo": "unclehowell/cedwyn-docs",
   "repo_branch": "main",
-  "repo_commit": "a31ef23520c42035d7935126f6a8e283f47f01a7",
-  "output_dir": ".",
-  "output_missing_index": ".",
-  "worker_url": "https://cedwyn.bucklerfamily.estate/email/",
-  "rendered_from": "declared live Worker endpoint; verify Worker deployment provenance separately"
+  "repo_commit": "e88665a6546db466060a6df12f57e214b222c2bd",
+  "build": {
+   "command": "python3 -m pip install --quiet --break-system-packages -r requirements.txt && python3 _theme-docs/build.py",
+   "rc": 1,
+   "stdout_tail": "[docs] RULE ghf_legalwiki/pye_v_buckler: folder names must be <id>_<id> in lowercase letters and digits\n[docs] RULE ghf_legalwiki/pye_v_buckler: banned word \"says\" in the text\n",
+   "stderr_tail": "2 rule problem(s); see DOCS-STANDARD.md\n"
+  }
  },
  "directory": {
   "how": "repo:unclehowell/cedwyn-directory/public",
@@ -969,7 +985,7 @@
   "bytes": 1177808,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-directory",
   "repo_branch": "main",
   "repo_commit": "5f6aa65d6dd16f5bf81670e9af758e935eb5253b",
@@ -981,25 +997,25 @@
   "bytes": 45062,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 1,
+  "secs": 2,
   "split_repo": "unclehowell/cedwyn-patagonia",
   "repo_branch": "main",
   "repo_commit": "7a7a6f5dc01349dbb52c18275c284f6827553976",
   "output_dir": "."
  },
  "dartboard": {
-  "how": "worker-crawl:https://cedwyn.bucklerfamily.estate/wayback/go/?u=https%3A%2F%2Fdartboard.righteous.workers.dev%2F",
+  "how": "worker-crawl:https://dartboard.righteous.workers.dev/",
   "files": 7,
   "bytes": 2350571,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 3,
+  "secs": 4,
   "split_repo": "unclehowell/cedwyn-dartboard",
   "repo_branch": "main",
-  "repo_commit": "ab8e37388d428726ed67bc0818343fd36cae16bb",
+  "repo_commit": "4a0522c448ac5a9d3868ceeb2727d8f5986dbd17",
   "output_dir": ".",
   "output_missing_index": ".",
-  "worker_url": "https://cedwyn.bucklerfamily.estate/wayback/go/?u=https%3A%2F%2Fdartboard.righteous.workers.dev%2F",
+  "worker_url": "https://dartboard.righteous.workers.dev/",
   "rendered_from": "declared live Worker endpoint; verify Worker deployment provenance separately"
  },
  "cyberspace": {
@@ -1008,7 +1024,7 @@
   "bytes": 53185,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-cyberspace",
   "repo_branch": "main",
   "repo_commit": "9f13f9f6ac18c5d46d248fa818255041b104a04e",
@@ -1017,14 +1033,26 @@
  "argentina-3d": {
   "how": "repo:unclehowell/cedwyn-argentina-3d/root",
   "files": 45,
-  "bytes": 2945755,
+  "bytes": 2945860,
   "has_index": true,
   "dropped_over_24MB": [],
   "secs": 2,
   "split_repo": "unclehowell/cedwyn-argentina-3d",
   "repo_branch": "main",
-  "repo_commit": "76c5906d85e13451249c160caacff0a275bc03b4",
+  "repo_commit": "08c39fbfdabda4d3d1c4a214aec0824dbeb61757",
   "output_dir": "."
+ },
+ "shop": {
+  "how": "repo:unclehowell/cedwyn-shop/public",
+  "files": 77,
+  "bytes": 1969538,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 1,
+  "split_repo": "unclehowell/cedwyn-shop",
+  "repo_branch": "main",
+  "repo_commit": "abeed22e243292925cf32887851d1f1f2ef5e88a",
+  "output_dir": "public"
  },
  "story": {
   "how": "repo:unclehowell/cedwyn-story/static/bpvsbuckler/dist",
@@ -1039,22 +1067,10 @@
   "build": {
    "command": "(npm ci --no-audit --no-fund || npm install --no-audit --no-fund) && npm run build",
    "rc": 0,
-   "stdout_tail": "\nadded 67 packages in 9s\n\n> bpvsbuckler@0.1.1 build\n> vite build\n\n\u001b[36mvite v5.4.21 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m\u2713\u001b[39m 35 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                \u001b[39m\u001b[1m\u001b[2m  3.49 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   1.40 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[35mmain-BybMKBdS.css  \u001b[39m\u001b[1m\u001b[2m 30.18 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   6.88 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-Yz4I5QJe.js  \u001b[39m\u001b[1m\u001b[33m807.04 kB\u001b[39m\u001b[22m\u001b[2m \u2502 gzip: 187.32 kB\u001b[22m\n\u001b[32m\u2713 built in 2.62s\u001b[39m\nCopied storyboard media into dist/media\n",
-   "stderr_tail": "npm error code EUSAGE\nnpm error\nnpm error The `npm ci` command can only install with an existing package-lock.json or\nnpm error npm-shrinkwrap.json with lockfileVersion >= 1. Run an install with npm@5 or\nnpm error later to generate a package-lock.json file, then try again.\nnpm error\nnpm error Clean install a project\nnpm error\nnpm error Usage:\nnpm error npm ci\nnpm error\nnpm error Options:\nnpm error [--install-strategy <hoisted|nested|shallow|linked>] [--legacy-bundling]\nnpm error [--global-style] [--omit <dev|optional|peer> [--omit <dev|optional|peer> ...]]\nnpm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]\nnpm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts] [--no-audit]\nnpm error [--no-bin-links] [--no-fund] [--dry-run]\nnpm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]\nnpm error [-ws|--workspaces] [--include-workspace-root] [--install-links]\nnpm error\nnpm error aliases: clean-install, ic, install-clean, isntall-clean\nnpm error\nnpm error Run \"npm help ci\" for more info\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T11_51_40_317Z-debug-0.log\n\u001b[33m\n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rollupOptions.output.manualChunks to improve chunking: https://cedwyn.bucklerfamily.estate/wayback/go/?u=https%3A%2F%2Frollupjs.org%2Fconfiguration-options%2F%23output-manualchunks\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m\n"
+   "stdout_tail": "\nadded 67 packages in 11s\n\n> bpvsbuckler@0.1.1 build\n> vite build\n\n\u001b[36mvite v5.4.21 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m\u2713\u001b[39m 35 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                \u001b[39m\u001b[1m\u001b[2m  3.49 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   1.40 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[35mmain-BybMKBdS.css  \u001b[39m\u001b[1m\u001b[2m 30.18 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   6.88 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-Yz4I5QJe.js  \u001b[39m\u001b[1m\u001b[33m807.04 kB\u001b[39m\u001b[22m\u001b[2m \u2502 gzip: 187.32 kB\u001b[22m\n\u001b[32m\u2713 built in 1.64s\u001b[39m\nCopied storyboard media into dist/media\n",
+   "stderr_tail": "npm error code EUSAGE\nnpm error\nnpm error The `npm ci` command can only install with an existing package-lock.json or\nnpm error npm-shrinkwrap.json with lockfileVersion >= 1. Run an install with npm@5 or\nnpm error later to generate a package-lock.json file, then try again.\nnpm error\nnpm error Clean install a project\nnpm error\nnpm error Usage:\nnpm error npm ci\nnpm error\nnpm error Options:\nnpm error [--install-strategy <hoisted|nested|shallow|linked>] [--legacy-bundling]\nnpm error [--global-style] [--omit <dev|optional|peer> [--omit <dev|optional|peer> ...]]\nnpm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]\nnpm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts] [--no-audit]\nnpm error [--no-bin-links] [--no-fund] [--dry-run]\nnpm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]\nnpm error [-ws|--workspaces] [--include-workspace-root] [--install-links]\nnpm error\nnpm error aliases: clean-install, ic, install-clean, isntall-clean\nnpm error\nnpm error Run \"npm help ci\" for more info\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-27T04_48_39_897Z-debug-0.log\n\u001b[33m\n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m\n"
   },
   "output_dir": "static/bpvsbuckler/dist"
- },
- "shop": {
-  "how": "repo:unclehowell/cedwyn-shop/public",
-  "files": 77,
-  "bytes": 1969538,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 2,
-  "split_repo": "unclehowell/cedwyn-shop",
-  "repo_branch": "main",
-  "repo_commit": "abeed22e243292925cf32887851d1f1f2ef5e88a",
-  "output_dir": "public"
  },
  "documentary": {
   "how": "repo:unclehowell/cedwyn-documentary/public",
@@ -1062,7 +1078,7 @@
   "bytes": 978773,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-documentary",
   "repo_branch": "main",
   "repo_commit": "ef87e593627f9fbb3126bc1bc9d6d8791970c6ac",
@@ -1074,7 +1090,7 @@
   "bytes": 200778,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-familytree",
   "repo_branch": "main",
   "repo_commit": "48f90b1332ebe5eacedb0fa1b3979424cf62e430",
@@ -1086,35 +1102,11 @@
   "bytes": 281544,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-kissed-frogs",
   "repo_branch": "main",
   "repo_commit": "fbc3c512354eae42647e07a492576f0c403a7f44",
   "output_dir": "public"
- },
- "wales": {
-  "how": "repo:unclehowell/cedwyn-wales-3d/root",
-  "files": 629,
-  "bytes": 30502689,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 6,
-  "split_repo": "unclehowell/cedwyn-wales-3d",
-  "repo_branch": "main",
-  "repo_commit": "6429ff8448fe41893708e2600b2d0504d140093a",
-  "output_dir": "."
- },
- "terrain": {
-  "how": "repo:unclehowell/cedwyn-wales-3d/root",
-  "files": 629,
-  "bytes": 30502689,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 6,
-  "split_repo": "unclehowell/cedwyn-wales-3d",
-  "repo_branch": "main",
-  "repo_commit": "6429ff8448fe41893708e2600b2d0504d140093a",
-  "output_dir": "."
  },
  "that-old-chestnut": {
   "how": "repo:unclehowell/cedwyn-that-old-chestnut/public",
@@ -1122,11 +1114,23 @@
   "bytes": 251454,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-that-old-chestnut",
   "repo_branch": "main",
   "repo_commit": "2fc47433cdbc4864f3cb764016b4b96e09059008",
   "output_dir": "public"
+ },
+ "wales": {
+  "how": "repo:unclehowell/cedwyn-wales-3d/root",
+  "files": 631,
+  "bytes": 31338944,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 5,
+  "split_repo": "unclehowell/cedwyn-wales-3d",
+  "repo_branch": "main",
+  "repo_commit": "3d13f654df86b12f9e05b21000fbf4cc4a2ae509",
+  "output_dir": "."
  },
  "forensic": {
   "how": "repo:unclehowell/cedwyn-forensic/root",
@@ -1146,23 +1150,23 @@
   "bytes": 360794,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-whattheydontsay",
   "repo_branch": "main",
   "repo_commit": "e5398ab75168e0daee02ea0176afd7c43dde689d",
   "output_dir": "public"
  },
- "blog": {
-  "how": "repo:unclehowell/cedwyn-blog/public",
-  "files": 2,
-  "bytes": 12018,
+ "terrain": {
+  "how": "repo:unclehowell/cedwyn-wales-3d/root",
+  "files": 631,
+  "bytes": 31338944,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
-  "split_repo": "unclehowell/cedwyn-blog",
+  "secs": 5,
+  "split_repo": "unclehowell/cedwyn-wales-3d",
   "repo_branch": "main",
-  "repo_commit": "1c1c8732c16720181395a140d975439032004459",
-  "output_dir": "public"
+  "repo_commit": "3d13f654df86b12f9e05b21000fbf4cc4a2ae509",
+  "output_dir": "."
  },
  "preservation": {
   "how": null,
@@ -1180,13 +1184,25 @@
   "dropped_over_24MB": [],
   "secs": 0
  },
+ "blog": {
+  "how": "repo:unclehowell/cedwyn-blog/public",
+  "files": 2,
+  "bytes": 12018,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 1,
+  "split_repo": "unclehowell/cedwyn-blog",
+  "repo_branch": "main",
+  "repo_commit": "1c1c8732c16720181395a140d975439032004459",
+  "output_dir": "public"
+ },
  "mr-wolf": {
   "how": "repo:unclehowell/cedwyn-mr-wolf/root",
   "files": 22,
   "bytes": 452328,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-mr-wolf",
   "repo_branch": "mr-wolf",
   "repo_commit": "d059c732bcb5893fc120becddf0fec8ca55bef4e",
@@ -1198,10 +1214,22 @@
   "bytes": 14836,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-settings",
   "repo_branch": "main",
   "repo_commit": "cef70cbc4867f4fc8e5ea7b8ea1f0fbddc891252",
+  "output_dir": "public"
+ },
+ "nft-art": {
+  "how": "repo:unclehowell/cedwyn-nft-art/public",
+  "files": 476,
+  "bytes": 74579506,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 3,
+  "split_repo": "unclehowell/cedwyn-nft-art",
+  "repo_branch": "main",
+  "repo_commit": "6ed235e6ce23a08a0fbe0d575086b2cddbcaf715",
   "output_dir": "public"
  },
  "releases": {
@@ -1210,7 +1238,7 @@
   "bytes": 78853,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-releases",
   "repo_branch": "main",
   "repo_commit": "6b0fef26cfcde4de42620fc36514c9fc2cb86469",
@@ -1222,7 +1250,7 @@
   "bytes": 15445,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-uptime",
   "repo_branch": "main",
   "repo_commit": "f2827859d6852358b0da8a2ff79840bf5f41c9ef",
@@ -1234,34 +1262,22 @@
   "bytes": 99878,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/coming-soon-57",
   "repo_branch": "main",
   "repo_commit": "184c19225eeeb3025f523e11ace29db5397c1802",
   "output_dir": "."
  },
- "nft-art": {
-  "how": "repo:unclehowell/cedwyn-nft-art/public",
-  "files": 476,
-  "bytes": 74579506,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 4,
-  "split_repo": "unclehowell/cedwyn-nft-art",
-  "repo_branch": "main",
-  "repo_commit": "6ed235e6ce23a08a0fbe0d575086b2cddbcaf715",
-  "output_dir": "public"
- },
  "theories": {
   "how": "repo:unclehowell/cedwyn-theories/root",
-  "files": 12,
-  "bytes": 125806,
+  "files": 15,
+  "bytes": 182124,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-theories",
   "repo_branch": "main",
-  "repo_commit": "2e1728d45b9e2c017a18da678db26935b9ab0d9c",
+  "repo_commit": "5aa281fa3d1456730dd679022e14faa4878b1a2f",
   "output_dir": "."
  },
  "peekaboo": {
@@ -1270,35 +1286,11 @@
   "bytes": 172315,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-peekaboo",
   "repo_branch": "main",
   "repo_commit": "f4b13e741d5155cf381a4b12d033aac7deb99142",
   "output_dir": "."
- },
- "bloculous": {
-  "how": "repo:unclehowell/cedwyn-bloculous/root",
-  "files": 18,
-  "bytes": 719886,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 2,
-  "split_repo": "unclehowell/cedwyn-bloculous",
-  "repo_branch": "main",
-  "repo_commit": "dae3e42bb752db1ee060140297691a295582dae3",
-  "output_dir": "."
- },
- "gifts": {
-  "how": "repo:unclehowell/cedwyn-gifts/public",
-  "files": 2,
-  "bytes": 66057,
-  "has_index": true,
-  "dropped_over_24MB": [],
-  "secs": 2,
-  "split_repo": "unclehowell/cedwyn-gifts",
-  "repo_branch": "main",
-  "repo_commit": "4d8c900937e86e14b97123322624a3046b5a9cd5",
-  "output_dir": "public"
  },
  "molt": {
   "how": "repo:unclehowell/cedwyn-molt/public",
@@ -1306,22 +1298,34 @@
   "bytes": 12913,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-molt",
   "repo_branch": "main",
   "repo_commit": "d12056bb010d3a1fac6be7229c2aaea08c0f2e3e",
   "output_dir": "public"
  },
- "military": {
-  "how": "repo:unclehowell/cedwyn-military/root",
-  "files": 8,
-  "bytes": 40401,
+ "gifts": {
+  "how": "repo:unclehowell/cedwyn-gifts/public",
+  "files": 2,
+  "bytes": 66057,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
-  "split_repo": "unclehowell/cedwyn-military",
+  "secs": 1,
+  "split_repo": "unclehowell/cedwyn-gifts",
   "repo_branch": "main",
-  "repo_commit": "171be36bcb7b1f6b37e8ca240d916ce680ad0563",
+  "repo_commit": "4d8c900937e86e14b97123322624a3046b5a9cd5",
+  "output_dir": "public"
+ },
+ "bloculous": {
+  "how": "repo:unclehowell/cedwyn-bloculous/root",
+  "files": 18,
+  "bytes": 719886,
+  "has_index": true,
+  "dropped_over_24MB": [],
+  "secs": 1,
+  "split_repo": "unclehowell/cedwyn-bloculous",
+  "repo_branch": "main",
+  "repo_commit": "dae3e42bb752db1ee060140297691a295582dae3",
   "output_dir": "."
  },
  "erp": {
@@ -1330,28 +1334,22 @@
   "bytes": 1408169,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 2,
+  "secs": 1,
   "split_repo": "unclehowell/cedwyn-erp",
   "repo_branch": "main",
   "repo_commit": "48f76a085b707f9bfd7a0f564f2574a7cb22bfbc",
   "output_dir": "public"
  },
- "docs": {
-  "how": "repo:unclehowell/cedwyn-docs/public",
-  "files": 9469,
-  "bytes": 103735654,
+ "military": {
+  "how": "repo:unclehowell/cedwyn-military/root",
+  "files": 8,
+  "bytes": 40401,
   "has_index": true,
   "dropped_over_24MB": [],
-  "secs": 234,
-  "split_repo": "unclehowell/cedwyn-docs",
+  "secs": 1,
+  "split_repo": "unclehowell/cedwyn-military",
   "repo_branch": "main",
-  "repo_commit": "190d2929cbd0d0b061e4f83f00beee11f80f9f6e",
-  "build": {
-   "command": "python3 -m pip install --quiet --break-system-packages -r requirements.txt && python3 _theme-docs/build.py",
-   "rc": 0,
-   "stdout_tail": "ureidentitymap [en] html\n[docs] ghf_wiki/tc_nomenclatureregister [en] html\n[docs] ghf_wiki/tc_parcelanomenclature [en] html\n[docs] ghf_wiki/tc_parcelbnomenclature [en] html\n[docs] ghf_wiki/tc_thetightrope [en] html\n[docs] ghf_wiki/tc_thetwoparcels [en] html\n[docs] ghf_wiki/tc_toplevelunderstandingwilliamsparcelatitl [en] html\n[docs] ghf_wiki/tc_wholefarmnomenclature [en] html\n[docs] ghf_wiki/tc_woodland [en] html\n[docs] ghf_wiki/tl_disclosureescalationmap [en] html\n[docs] ghf_wiki/tl_forensicmasterchronology6october2026 [en] html\n[docs] ghf_wiki/tl_forensicmasterchronologyauthoritativecor [en] html\n[docs] ghf_wiki/tl_recordsaccesschronology [en] html\n[docs] ghf_wiki/tl_reorg [en] html\n[docs] ghf_wiki/tl_sourceconflictsregister [en] html\n[docs] ghf_wiki/tl_threepartparcelaforensicscopetitleassess [en] html\n[docs] ghf_wiki/tl_threepartsofparceladivergentchronologies [en] html\n[docs] ghf_wiki/tl_timeline [en] html\n[docs] ghf_wiki/tl_twomarybucklersnameidentitytimeline [en] html\n[docs] ghf_wiki/tl_update20260930 [en] html\n[docs] done: 1045 document(s), 1047 HTML language build(s), 4 archived PDF link(s), 1019 current PDF link(s) -> /home/runner/work/cedwyn/cedwyn/split_tmp_docs/public\n",
-   "stderr_tail": ""
-  },
-  "output_dir": "public"
+  "repo_commit": "171be36bcb7b1f6b37e8ca240d916ce680ad0563",
+  "output_dir": "."
  }
 }
