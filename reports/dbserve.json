@@ -1,32 +1,32 @@
 {
- "db_version": "7539f066f2c1",
- "paths_served_from_db": 8425,
- "blobs": 5454,
+ "db_version": "6672923a86cf",
+ "paths_served_from_db": 8427,
+ "blobs": 5458,
  "files_dropped": {
-  "document": 3267,
-  "image": 1525,
-  "data": 2238,
+  "document": 3269,
+  "image": 1526,
+  "data": 2239,
   "audio": 84
  },
  "bytes_dropped": {
-  "document": 1254035789,
-  "image": 135552383,
-  "data": 48122176,
+  "document": 1254214110,
+  "image": 135626523,
+  "data": 48122087,
   "audio": 14922925
  },
- "bytes_dropped_total": 1452633273,
+ "bytes_dropped_total": 1452885645,
  "files_kept_as_well": {
   "image": 1107,
-  "data": 162,
+  "data": 160,
   "document": 12
  },
  "kept_why": {
   "named in page markup": 749,
-  "link/meta tag": 47,
+  "link/meta tag": 46,
   "css url()": 28,
   "fetched by script": 35,
   "webapp database / A2UI surface (read without a service worker)": 49,
-  "download file (.csv opened by a plain link, outside the service worker)": 24,
+  "download file (.csv opened by a plain link, outside the service worker)": 23,
   "fetched by browsers outside a service worker": 17,
   "page without runtime": 48,
   "flower gallery first-visit image/download": 268,
