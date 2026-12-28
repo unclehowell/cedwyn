@@ -4,7 +4,7 @@
  "blobs": 5462,
  "blob_bytes": 696368149,
  "blob_skipped_over_cap": 9,
- "edges": 535665,
+ "edges": 535662,
  "nodes": 1708,
  "fts_rows": 17032,
  "captures": 184,
@@ -30,7 +30,7 @@
  "title_theory_refs": 36,
  "blobmap_paths": 8434,
  "blobmap_blobs": 5462,
- "db_version": "8ce3facabb50",
+ "db_version": "7815b9d6d455",
  "db_bytes": 930533376,
  "chunks": 3550,
  "chunk_max_bytes": 262144
