@@ -339,6 +339,118 @@
       "status": "tracked_issue_open",
       "issue_number": 10,
       "url": "https://github.com/unclehowell/cedwyn-emails/issues/10"
+    },
+    "unclehowell/cedwyn-wiki": {
+      "app": "Legal Wiki & Evidence",
+      "page": "/wiki/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 32,
+      "url": "https://github.com/unclehowell/cedwyn-wiki/issues/32"
+    },
+    "unclehowell/cedwyn-story": {
+      "app": "The Story & Documentary",
+      "page": "/story/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 7,
+      "url": "https://github.com/unclehowell/cedwyn-story/issues/7"
+    },
+    "unclehowell/cedwyn-arcade": {
+      "app": "Arcade",
+      "page": "/arcade/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 7,
+      "url": "https://github.com/unclehowell/cedwyn-arcade/issues/7"
+    },
+    "unclehowell/cedwyn-authorities": {
+      "app": "Public Authorities & Council Chamber",
+      "page": "/authorities/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 11,
+      "url": "https://github.com/unclehowell/cedwyn-authorities/issues/11"
+    },
+    "unclehowell/cedwyn-wdtk": {
+      "app": "FOI Requests",
+      "page": "/wdtk/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 18,
+      "url": "https://github.com/unclehowell/cedwyn-wdtk/issues/18"
+    },
+    "unclehowell/cedwyn-review": {
+      "app": "Independent Review",
+      "page": "/review/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 9,
+      "url": "https://github.com/unclehowell/cedwyn-review/issues/9"
+    },
+    "unclehowell/cedwyn-hubspot": {
+      "app": "HubSpot Task Control",
+      "page": "/hubspot/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 17,
+      "url": "https://github.com/unclehowell/cedwyn-hubspot/issues/17"
+    },
+    "unclehowell/cedwyn-garden": {
+      "app": "Flower Garden",
+      "page": "/garden/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 6,
+      "url": "https://github.com/unclehowell/cedwyn-garden/issues/6"
+    },
+    "unclehowell/cedwyn-revival-ar": {
+      "app": "Revival AR",
+      "page": "/revival-ar/",
+      "mode": "mirror",
+      "status": "tracked_issue_open",
+      "issue_number": 12,
+      "url": "https://github.com/unclehowell/cedwyn-revival-ar/issues/12"
+    },
+    "unclehowell/cedwyn-peekaboo": {
+      "app": "Peekaboo",
+      "page": "/peekaboo/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 9,
+      "url": "https://github.com/unclehowell/cedwyn-peekaboo/issues/9"
+    },
+    "unclehowell/cedwyn-bloculous": {
+      "app": "Bloculous",
+      "page": "/bloculous/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 5,
+      "url": "https://github.com/unclehowell/cedwyn-bloculous/issues/5"
+    },
+    "unclehowell/cedwyn-theories": {
+      "app": "Theories",
+      "page": "/theories/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 17,
+      "url": "https://github.com/unclehowell/cedwyn-theories/issues/17"
+    },
+    "unclehowell/cedwyn-garden-store": {
+      "app": "Garden Store",
+      "page": "/garden-store/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 10,
+      "url": "https://github.com/unclehowell/cedwyn-garden-store/issues/10"
+    },
+    "unclehowell/cedwyn-storytime": {
+      "app": "Storytime",
+      "page": "/storytime/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 8,
+      "url": "https://github.com/unclehowell/cedwyn-storytime/issues/8"
     }
   }
 }
