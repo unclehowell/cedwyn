@@ -23,7 +23,13 @@ with tempfile.TemporaryDirectory() as tmp:
     problem = json.loads((folder / "bp-v-buckler-problem.json").read_text(encoding="utf-8"))
     apps = json.loads((folder / "applications.json").read_text(encoding="utf-8"))
     assert problem["case_id"] == "BP-V-BUCKLER-1987"
+    assert problem["version"] == "0.2.0"
     assert "HYP-001" in [h["id"] for h in problem["hypotheses"]]
+    assert "not certified exhaustive" in problem["problem"]["candidate_domain_status"]
+    assert "assessment_event_schema" in problem["alignment_protocol"]
+    assert problem["convergence_conditions"]["status"] == "conditional_not_assumed"
+    assert problem["reference_policy"]["status"] == "no_probability_model_for_overall_case"
+    assert len((folder / "bp-v-buckler-problem.json").read_text(encoding="utf-8")) < 50000
     assert apps["counts"]["app_repository_entries"] == len(json.loads((ROOT / "split-repos.json").read_text())["apps"])
     assert apps["counts"]["scoped_repositories_including_central"] == apps["counts"]["app_repository_entries"] + 1
     assert any(row["repo"] == "unclehowell/cedwyn-story" for row in apps["applications"])
