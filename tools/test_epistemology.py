@@ -27,4 +27,8 @@ with tempfile.TemporaryDirectory() as tmp:
     assert apps["counts"]["app_repository_entries"] == len(json.loads((ROOT / "split-repos.json").read_text())["apps"])
     assert apps["counts"]["scoped_repositories_including_central"] == apps["counts"]["app_repository_entries"] + 1
     assert any(row["repo"] == "unclehowell/cedwyn-story" for row in apps["applications"])
-print("Epistemology publication test passed.")
+    assert apps["counts"]["app_repository_entries"] == 70
+    assert apps["counts"]["scoped_repositories_including_central"] == 71
+    assert sum(1 for row in apps["applications"] if row["integration_status"] == "tracked_issue_open") == 70
+    assert all(row["github_issue"] for row in apps["applications"])
+print("Epistemology publication test passed: 70 app issue links, 71 scoped repositories.")
