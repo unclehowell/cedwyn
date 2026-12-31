@@ -1,7 +1,7 @@
 {
   "schema": "cedwyn_mu_problem/v1",
   "case_id": "BP-V-BUCKLER-1987",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "working_case_specification_not_a_finding",
   "updated_at": "2026-12-31",
   "title": "BP Properties Ltd v Buckler [1987] and the Great House Farm / Tŷ Mawr history",
@@ -82,7 +82,11 @@
       ],
       "probability_policy": "Do not assign numerical probabilities unless the candidate space, reference measure, evidence-derived constraints, source/channel model and calibration conditions are declared and justified."
     },
-    "answer_equivalence": "Two answers count as equivalent only if they preserve the same actors, parcel, dates, legal/physical interest, act, source scope and qualification. Different parcels, different causes of action, occupation versus ownership, and a source recital versus an inspected original are not equivalent answers."
+    "answer_equivalence": "Two answers count as equivalent only if they preserve the same actors, parcel, dates, legal/physical interest, act, source scope and qualification. Different parcels, different causes of action, occupation versus ownership, and a source recital versus an inspected original are not equivalent answers.",
+    "candidate_domain_status": "Starter hypothesis families only; not certified exhaustive. Any reviewer or agent may add an omitted viable explanation with grounds, and convergence within this initial set must never be represented as proof that omitted explanations are false.",
+    "answer_set_policy": "Compute and preserve the complete supported answer set relative to the declared candidate domain and grounds. If multiple answers remain, retain them. If no answer satisfies the grounds, flag inconsistency or a missing candidate; do not force a result.",
+    "proposition_scoping_policy": "Every proposition must state exact actors/persons, place, parcel, date interval, legal or physical interest, act, instrument/proceeding and jurisdiction. Scope changes create a new or revised versioned proposition, not silent equivalence.",
+    "owner_position_policy": "Owner-supplied propositions are attributed human positions and hypothesis-generation inputs, not primary source evidence. Retain them faithfully and expose their supporting grounds and counter-evidence separately."
   },
   "hypotheses": [
     {
@@ -357,5 +361,151 @@
     "not_finding_of_crime": "No criminal allegation is a finding of fact by virtue of its inclusion here.",
     "not_complete": "This is the first version and must be expanded from the central catalogue and original source inspection.",
     "all_applications": "All application views and agents must resolve claims and evidence back to this shared case specification; they must not keep competing verdict copies."
+  },
+  "alignment_protocol": {
+    "id": "MU-HUMAN-AI-BP-V-BUCKLER-1",
+    "version": "1.0.0",
+    "objective": "Reproducible convergence of human and AI reasoning on the same declared historical problem, without forcing agreement or confusing preference alignment with truth.",
+    "common_problem_tuple": [
+      "language",
+      "candidate_hypotheses",
+      "grounds_and_constraints",
+      "consequence_relation",
+      "question",
+      "output_format",
+      "answer_equivalence"
+    ],
+    "freeze_before_assessment": [
+      "problem specification version and SHA-256",
+      "proposition ID and exact scope",
+      "evidence bundle manifest and SHA-256",
+      "source locators actually inspected by each reviewer",
+      "inference-rule and legal-rule versions",
+      "candidate-domain version and known omissions",
+      "declared reference distribution and channel model, if probabilities are used"
+    ],
+    "assessment_event_schema": {
+      "required_fields": [
+        "assessment_id",
+        "reviewer_type",
+        "reviewer_or_model_identifier",
+        "created_at_utc",
+        "problem_version",
+        "proposition_id",
+        "exact_proposition_scope",
+        "evidence_bundle_version",
+        "evidence_bundle_sha256",
+        "sources_actually_inspected",
+        "inference_rule_version",
+        "answer_set",
+        "status",
+        "supporting_grounds",
+        "contrary_grounds",
+        "source_independence_assessment",
+        "assumptions",
+        "unresolved_questions",
+        "evidence_that_would_change_the_assessment"
+      ],
+      "optional_fields": [
+        "probability_distribution",
+        "reference_measure_id",
+        "channel_model_id",
+        "calibration_report",
+        "model_prompt_or_protocol_hash",
+        "auditor_notes"
+      ],
+      "reviewer_types": [
+        "human_owner",
+        "human_independent_reviewer",
+        "ai_model"
+      ]
+    },
+    "comparison_sequence": [
+      "Collect the human and AI assessments independently against the same frozen proposition and source bundle.",
+      "Compare access, inspected source locators, source-family dependencies and completeness.",
+      "Compare proposition scope, candidate set, assumptions and consequence rules.",
+      "Compare supported answer sets before comparing numerical probabilities.",
+      "Classify disagreement and identify the smallest additional ground or rule clarification that would resolve it.",
+      "Append a new assessment and update; never overwrite the previous assessment."
+    ],
+    "disagreement_categories": [
+      "different_source_bundle_or_access",
+      "different_source_passage_or_transcription",
+      "different_source_independence_or_channel_model",
+      "different_proposition_scope",
+      "different_candidate_hypothesis_domain",
+      "different_inference_or_legal_rule",
+      "different_reference_measure_or_prior",
+      "different_calibration_or_probability_model",
+      "different_causal_structure",
+      "different_value_or_action_preference",
+      "unresolved_or_underidentified"
+    ],
+    "agreement_rule": "Agreement is recorded only when reviewers address the same proposition scope with the same problem version and materially equivalent grounds/rules, and their complete supported answer sets are equivalent. Preference votes or majority agreement do not establish historical truth.",
+    "preference_alignment_rule": "DPO/RLHF preference optimisation may shape response behaviour but is not a source of historical evidence or a truth criterion. Never reward mere agreement with the owner, the state, an institution, a majority or another model.",
+    "audit_rule": "Assessments, source-bundle manifests, rule changes and resolution events are append-only and versioned."
+  },
+  "convergence_conditions": {
+    "status": "conditional_not_assumed",
+    "requirements": [
+      "The true explanation is represented within the candidate domain (realisability).",
+      "The grounds/reference structure does not assign the true explanation zero support through an unjustified assumption.",
+      "Evidence channels are sufficiently reliable, correctly scoped and not silently dependent or manipulated.",
+      "The relevant observations are sufficiently informative and satisfy the stated stability/sampling assumptions.",
+      "Competing explanations are distinguishable by available or obtainable observations."
+    ],
+    "failure_policy": "If any condition is unknown, mark it unknown. If the truth may be outside the candidate domain, expand the domain. If alternatives are observationally equivalent, return the full equivalence class and a discriminating-test request. Do not claim unconditional convergence."
+  },
+  "reference_policy": {
+    "status": "no_probability_model_for_overall_case",
+    "rule": "No probability distribution is emitted unless the outcome space, reference/prior, evidence-derived constraints, evidence-channel assumptions and calibration are declared and justified.",
+    "maxent": "Shannon maximum entropy requires a defined outcome space, constraints and justified counting/symmetry reference (uniform in the finite counting case).",
+    "kl": "KL/relative-entropy projection requires a declared reference distribution q and a stated feasible constraint set; D_KL(p||q) is directional and is not a symmetric distance or a truth score.",
+    "underdetermined_output": "not determined by present grounds; preserve every feasible answer",
+    "never_do": [
+      "Do not invent equal priors because two explanations are currently unresolved.",
+      "Do not use institutional prestige or owner preference to assign a likelihood.",
+      "Do not treat repeated dependent records as independent likelihood contributions.",
+      "Do not turn research priority or potential harm into evidential probability."
+    ]
+  },
+  "related_existing_models": [
+    {
+      "id": "TT-0001",
+      "path": "data/title-theory.json",
+      "role": "Existing leading working hypothesis about sequential parcel capture and permission-framing.",
+      "status": "leading_working_hypothesis_unproven",
+      "relationship": "Related hypothesis model; cross-link and reconcile proposition scope. Do not merge or promote it into an established finding."
+    },
+    {
+      "id": "1000-CUTS",
+      "path": "/thousand-cuts/",
+      "role": "Existing dated chronology and dependency layer; preserve its existing exact layer ID and source references when connecting.",
+      "status": "existing_working_chronology",
+      "relationship": "Chronology view over evidence; individual entries should link to the canonical proposition IDs."
+    },
+    {
+      "id": "OBSERVATIONS",
+      "path": "data/observations.json",
+      "role": "Existing Level 2 observations with limits, test questions and source references.",
+      "status": "existing_level_2_register",
+      "relationship": "Observations remain derived records, not primary sources or automatic findings of intent."
+    }
+  ],
+  "application_scope": {
+    "split_manifest_app_repository_entries": 70,
+    "central_repository": "unclehowell/cedwyn",
+    "scoped_repositories_including_central": 71,
+    "note": "The 70 app repository entries are not independently proven to equal 70 distinct live webapp routes. Reconcile the route, theme and visitor-area maps separately.",
+    "app_adoption_issue_index": "data/mu-app-issues.json",
+    "app_issue_status": "70 of 70 app repository entries have an open scoped [MU-636] issue; issue creation is tracking, not implementation.",
+    "central_global_entry": "/epistemology/",
+    "estate_wide_agent_tools": [
+      "get_mu_inference_contract",
+      "get_bp_v_buckler_case_problem",
+      "get_bp_v_buckler_case_pack",
+      "get_mu_application_registry"
+    ],
+    "verification_status": "central integration on draft branch; not merged, deployed or live-verified; app-specific role integrations remain open in each repository."
   }
 }
