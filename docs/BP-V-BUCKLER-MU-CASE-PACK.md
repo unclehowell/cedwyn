@@ -101,3 +101,26 @@ The protocol records human-owner, independent-human and AI-model assessments sep
 Convergence is expressly conditional: the truth must be represented, not excluded by an unjustified zero-support assumption, reached through reliable and sufficiently informative channels, and distinguishable from alternatives. If the candidates are observationally equivalent, the answer stays set-valued and the report asks for a discriminating record. No probability is supplied for the overall case because a justified reference distribution and calibrated channel model are not yet specified.
 
 The case pack also cross-links the existing [TT-0001 title-theory model](../data/title-theory.json), [Level 2 observations](../data/observations.json) and the [1000 Cuts chronology](/thousand-cuts/). These remain related models and derived views, not replacements for Level 1 source artifacts.
+
+
+## Estate-wide repository scope: supporting systems
+
+The 71 app/core repositories in the split manifest (70 app entries plus central Cedwyn) are not the entire repository footprint that supports this case. A further nine repositories have been identified and added to the shared support registry:
+
+| Repository | Role | Tracking |
+|---|---|---|
+| `unclehowell/BucklerFamilyFarm` | Family-estate Great House Farm source site | [Issue #18](https://github.com/unclehowell/BucklerFamilyFarm/issues/18) |
+| `unclehowell/cedwyn-movie` | Documentary scripts, frame manifests, clips and subtitles | GitHub Issues disabled; central #636 tracking |
+| `unclehowell/cedwyn-studios` | Documentary scene/shot packages | [Issue #6](https://github.com/unclehowell/cedwyn-studios/issues/6) |
+| `unclehowell/cedwyn-navigator` | Estate navigator / shared header and app frame | [Issue #9](https://github.com/unclehowell/cedwyn-navigator/issues/9) |
+| `unclehowell/ghf-contradiction-flywheel` | Institutional statements, archive holdings and contradiction research | [Issue #3](https://github.com/unclehowell/ghf-contradiction-flywheel/issues/3) |
+| `unclehowell/sitrep` | Estate situation reporting | [Issue #1](https://github.com/unclehowell/sitrep/issues/1) |
+| `unclehowell/cclerk` | Clerk / record and correspondence support (route to verify) | [Issue #3](https://github.com/unclehowell/cclerk/issues/3) |
+| `unclehowell/dartboard` | Legacy rights/options/action view (route/successor to verify) | [Issue #3](https://github.com/unclehowell/dartboard/issues/3) |
+| `unclehowell/unclehowell.github.io` | GitHub Pages host including the catalogue.bucklerfamily.estate browser | GitHub Issues disabled; central #636 tracking |
+
+Thus the current monitored scope is **71 app/core repositories + 9 case-support repositories = 80 repositories**. This is a repository scope, not proof that there are 80 distinct live webapp routes. Twenty other repositories visible in the account inventory were not included because they appear unrelated, legacy commerce/technology, private infrastructure or expressly outside the Cedwyn case scope; they must not be silently treated as part of the historical case.
+
+Each support repository has a role-specific task. Seven have their own open issue; two with Issues disabled are recorded for central tracking. Tracking status is not implementation or production verification.
+
+The FamilyFarm repository's own rights and licensing terms must remain intact. The documentary and film stores must keep source IDs and claim qualifiers in each frame/scene. The contradiction flywheel must test scope-matched institutional statements without slogans such as “every blank is an answer” or a universal limitation-period rule. The GitHub Pages host must only connect the BucklerFamily catalogue route; unrelated financecheque.uk material is out of scope.
