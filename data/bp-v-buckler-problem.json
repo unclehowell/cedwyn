@@ -1,0 +1,361 @@
+{
+  "schema": "cedwyn_mu_problem/v1",
+  "case_id": "BP-V-BUCKLER-1987",
+  "version": "0.1.0",
+  "status": "working_case_specification_not_a_finding",
+  "updated_at": "2026-12-31",
+  "title": "BP Properties Ltd v Buckler [1987] and the Great House Farm / Tŷ Mawr history",
+  "purpose": "One shared, versioned historical problem for human and AI review across the BucklerFamily.Estate repositories and applications.",
+  "principle": {
+    "name": "MU / Epistemic Zero",
+    "theorem": "Consistent inference is possible.",
+    "discipline": "Assume nothing beyond what the constraints demand, and preserve every distinction and answer that the grounds support.",
+    "alignment_target": "Human and AI assessments use the same declared problem specification, evidence version, consequence rules and answer-equivalence criteria. Agreement is an outcome, never a target imposed by preference."
+  },
+  "problem": {
+    "language": "en-GB",
+    "candidate_domain": [
+      "HYP-001",
+      "HYP-002",
+      "HYP-003",
+      "HYP-004"
+    ],
+    "grounds": {
+      "primary_records": [
+        "EV-0080"
+      ],
+      "related_catalogue_records": [
+        "EV-0032",
+        "EV-0034",
+        "EV-0041",
+        "EV-0049",
+        "EV-0050",
+        "EV-0065"
+      ],
+      "owner_statements": [
+        {
+          "id": "OWNER-POSITION-001",
+          "description": "The owner's leading account is that a coordinated land seizure / racketeering pattern involving fraud, concealment and public or government participation displaced the Williams–Buckler family from ancestral land and enabled development affecting a medieval burial landscape.",
+          "evidential_role": "Attributed human position and hypothesis-generating input; not a primary document and not proof of the alleged acts.",
+          "status": "recorded_not_independently_proven"
+        },
+        {
+          "id": "OWNER-POSITION-002",
+          "description": "The owner asserts family custodianship / occupation from 1667, continuing displacement after the 1988 eviction, and a surviving proprietary interest in a final parcel that was not legally extinguished in 1974.",
+          "evidential_role": "Attributed owner position; each proposition requires its own scope, dates, parcel identity and documentary chain.",
+          "status": "recorded_not_independently_proven"
+        },
+        {
+          "id": "OWNER-POSITION-003",
+          "description": "The owner identifies the archaeological landscape as Wales' largest medieval burial site and asserts that a housing estate was built over it.",
+          "evidential_role": "Attributed historical/archaeological claim; site identity, footprint, burial classification and comparative superlative require independent verification.",
+          "status": "recorded_not_independently_proven"
+        }
+      ]
+    },
+    "consequence_relation": "Source-constrained historical and legal reasoning with explicit scope, dependency and counter-evidence; legal propositions require the applicable law and procedural record.",
+    "question": "What does the available evidence establish, leave possible, contradict or fail to determine about family continuity, land interests, parcel boundaries, conveyances, registration, proceedings, public-body actions, archaeological development and displacement at Great House Farm / Tŷ Mawr?",
+    "output": {
+      "required_sections": [
+        "complete_supported_answer_set",
+        "direct_source_content",
+        "observations",
+        "inference_steps",
+        "supporting_evidence",
+        "contrary_evidence",
+        "source_independence_and_channel_limits",
+        "alternative_hypotheses",
+        "unresolved_freedom",
+        "discriminating_next_records",
+        "human_assessment",
+        "ai_assessment"
+      ],
+      "allowed_statuses": [
+        "directly_established_by_source",
+        "established_within_stated_scope",
+        "strongly_supported",
+        "provisional",
+        "disputed",
+        "not_established",
+        "refuted_within_stated_scope",
+        "not_yet_assessed"
+      ],
+      "probability_policy": "Do not assign numerical probabilities unless the candidate space, reference measure, evidence-derived constraints, source/channel model and calibration conditions are declared and justified."
+    },
+    "answer_equivalence": "Two answers count as equivalent only if they preserve the same actors, parcel, dates, legal/physical interest, act, source scope and qualification. Different parcels, different causes of action, occupation versus ownership, and a source recital versus an inspected original are not equivalent answers."
+  },
+  "hypotheses": [
+    {
+      "id": "HYP-001",
+      "label": "Coordinated fraudulent land seizure with public/government participation",
+      "description": "The owner's leading hypothesis: private and/or public actors coordinated acts involving fraudulent or misleading instruments, concealment, institutional powers or proceedings to acquire or consolidate control over ancestral Williams–Buckler land, displace its custodians and enable development affecting a medieval burial landscape.",
+      "status": "owner_proposed_live_hypothesis",
+      "requirements": [
+        "identify actors",
+        "identify each alleged act and document",
+        "prove intent/knowledge where required",
+        "trace parcel and title scope",
+        "identify coordination mechanism",
+        "identify public-body role precisely",
+        "show causation and consequence",
+        "test contrary explanations"
+      ],
+      "no_presumption": "The hypothesis is not a finding of criminality, conspiracy, fraud or liability."
+    },
+    {
+      "id": "HYP-002",
+      "label": "Ordinary title transfers and possession proceedings without a coordinated criminal scheme",
+      "description": "The property changes and court proceedings resulted from ordinary transactions, tenancy history, title registration and possession litigation, without a coordinated fraudulent scheme.",
+      "status": "alternative_to_test",
+      "requirements": [
+        "show valid authority and title at each step",
+        "match every transfer to the exact parcel",
+        "explain procedural sequence",
+        "address source gaps and contrary records",
+        "explain archaeological and displacement outcomes"
+      ]
+    },
+    {
+      "id": "HYP-003",
+      "label": "Mixed explanation: lawful transactions plus specific irregularities or institutional failures",
+      "description": "Some transactions may have been legally effective while particular documents, notices, records, decisions or actions involved error, omission, unfairness or actor-specific misconduct without one coordinated scheme.",
+      "status": "alternative_to_test",
+      "requirements": [
+        "localise each irregularity",
+        "separate error from intent",
+        "identify affected parcel and consequence",
+        "avoid extrapolating one incident to all actors"
+      ]
+    },
+    {
+      "id": "HYP-004",
+      "label": "Parcel / instrument / procedural-scope mismatch",
+      "description": "Later claims or registrations may have treated distinct parcels, interests, proceedings or instruments as interchangeable; one or more interests may have survived separately even where another parcel or possession claim was determined.",
+      "status": "alternative_to_test",
+      "requirements": [
+        "reconcile original plans and schedules",
+        "map each instrument to parcel IDs",
+        "distinguish 1962 and 1974 proceedings",
+        "trace register applications and notices",
+        "identify the exact alleged surviving interest"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "CLM-COURT-1987-001",
+      "proposition": "The Court of Appeal judgment concerns Great House Farm at Llandough near Penarth and records BP Properties Ltd as the registered proprietor of the whole farm from November 1982.",
+      "scope": {
+        "place": "Great House Farm, Llandough near Penarth",
+        "date": "31 July 1987 judgment; registration stated as November 1982"
+      },
+      "status": "directly_established_by_source",
+      "grounds": [
+        "EV-0080"
+      ],
+      "limits": "This establishes what the judgment records; it does not independently prove the underlying registration instrument or every parcel boundary."
+    },
+    {
+      "id": "CLM-APPEAL-SCOPE-001",
+      "proposition": "The 1987 appeal was limited to the farmhouse and garden; the possession order concerning the rest of the farm was not challenged on appeal.",
+      "scope": {
+        "place": "Farmhouse and garden compared with remainder of Great House Farm",
+        "date": "1987 appeal"
+      },
+      "status": "directly_established_by_source",
+      "grounds": [
+        "EV-0080"
+      ],
+      "limits": "The unchallenged result concerning the remainder is not equivalent to a separately determined ownership claim for every later parcel model."
+    },
+    {
+      "id": "CLM-1974-FRESH-ACTION-001",
+      "proposition": "The fresh 1974 possession and mesne-profits action was adjourned part-heard on 3 July 1974 for a formal defence and, according to the 1987 judgment, was never finally heard.",
+      "scope": {
+        "place": "Farmhouse and garden as described in the judgment",
+        "date": "3 July 1974 onward"
+      },
+      "status": "directly_established_by_source",
+      "grounds": [
+        "EV-0080"
+      ],
+      "limits": "The procedural fate of this action must be separated from the earlier 1962 action and order."
+    },
+    {
+      "id": "CLM-1962-ORDER-001",
+      "proposition": "A possession order was made on 11 December 1962 in the earlier county-court action brought against Frederick Buckler and Mrs Buckler.",
+      "scope": {
+        "place": "Farmhouse and garden as described in the judgment",
+        "date": "11 December 1962"
+      },
+      "status": "directly_established_by_source",
+      "grounds": [
+        "EV-0080"
+      ],
+      "limits": "The order is currently known in the catalogue through the 1987 judgment's account; the independent original has not been inspected in the present catalogue assessment."
+    },
+    {
+      "id": "CLM-1974-ENFORCEMENT-001",
+      "proposition": "BP Pension Trust sought leave to enforce the 1962 order in September 1974, and leave was granted on 19 September 1974.",
+      "scope": {
+        "place": "Farmhouse and garden as described in the judgment",
+        "date": "17–19 September 1974"
+      },
+      "status": "directly_established_by_source",
+      "grounds": [
+        "EV-0080"
+      ],
+      "limits": "The judgment is direct evidence of its account and holding; original court file documents should still be sought for independent inspection."
+    },
+    {
+      "id": "CLM-HOUSE-GARDEN-TITLE-1974-001",
+      "proposition": "The Court of Appeal held that the landlord's title to the farmhouse and garden had not been extinguished by 31 October 1974 because the 1962 action had been commenced in time and the resulting possession order remained enforceable.",
+      "scope": {
+        "place": "Farmhouse and garden only",
+        "date": "31 October 1974; judicial holding delivered 31 July 1987"
+      },
+      "status": "established_within_stated_scope",
+      "grounds": [
+        "EV-0080"
+      ],
+      "limits": "Do not extend this holding automatically to a different parcel, a different proprietary interest or a separate cause of action."
+    },
+    {
+      "id": "CLM-LAST-PARCEL-SURVIVING-INTEREST-001",
+      "proposition": "The owner contends that a final separate parcel or proprietary interest was not legally extinguished in 1974.",
+      "scope": {
+        "place": "Exact parcel / interest to be reconciled with the current parcel model and registration file",
+        "date": "1974"
+      },
+      "status": "provisional",
+      "grounds": [
+        "OWNER-POSITION-002"
+      ],
+      "limits": "This is not resolved merely by noting that the fresh 1974 action was never finally heard. Identify the relevant parcel, cause of action, title instrument, registration and applicable statutory rule; distinguish it from the farmhouse-and-garden holding in the 1987 judgment."
+    },
+    {
+      "id": "CLM-FAMILY-CUSTODIANSHIP-1667-001",
+      "proposition": "The Williams–Buckler family maintained continuous custodianship or occupation of Great House Farm / Tŷ Mawr from 1667 for the period claimed by the owner.",
+      "scope": {
+        "place": "Exact farmhouse, land and parcel footprints to be identified",
+        "date": "1667 onward"
+      },
+      "status": "provisional",
+      "grounds": [
+        "OWNER-POSITION-002"
+      ],
+      "limits": "Build a generation-by-generation and parcel-by-parcel chain. Do not infer freehold ownership solely from occupation, or assume continuity through undocumented gaps."
+    },
+    {
+      "id": "CLM-ANCESTRAL-INDIGENOUS-001",
+      "proposition": "The family's relationship to the land forms part of an ancestral / indigenous Welsh continuity claim.",
+      "scope": {
+        "place": "Great House Farm / Tŷ Mawr and the relevant Welsh community and historical context",
+        "date": "To be defined"
+      },
+      "status": "provisional",
+      "grounds": [
+        "OWNER-POSITION-002"
+      ],
+      "limits": "Define 'indigenous' precisely and supply relevant genealogical, landholding, linguistic, cultural or legal grounds. Long local residence alone does not settle the classification."
+    },
+    {
+      "id": "CLM-COORDINATED-LAND-SEIZURE-001",
+      "proposition": "Private and/or public actors coordinated a fraudulent land seizure or racketeering scheme involving concealment and institutional participation.",
+      "scope": {
+        "place": "Great House Farm / Tŷ Mawr; actors, parcels and acts to be atomised",
+        "date": "Relevant events to be dated separately"
+      },
+      "status": "provisional",
+      "grounds": [
+        "OWNER-POSITION-001"
+      ],
+      "limits": "Separate fraud, concealment, forgery, public-body role, coordination, intent, causation and loss. Each needs actor-specific evidence and an alternative explanation."
+    },
+    {
+      "id": "CLM-ARCHAEOLOGY-LARGEST-SITE-001",
+      "proposition": "The housing estate was developed over Wales' largest medieval burial site.",
+      "scope": {
+        "place": "Exact GGAT / HER site and development footprint to be reconciled; do not conflate Great House Farm with Llandough Farm / Kiss Frog or Cowbridge-side Llandough",
+        "date": "Medieval cemetery; development dates to be specified"
+      },
+      "status": "provisional",
+      "grounds": [
+        "OWNER-POSITION-003"
+      ],
+      "limits": "Verify site identity, site boundary, medieval date, burial count and methodology, development footprint, planning record, and comparative evidence for the 'largest in Wales' claim."
+    },
+    {
+      "id": "CLM-DISPLACEMENT-1988-001",
+      "proposition": "The family was displaced from the farmhouse / estate following the 1988 possession and demolition events and remains dispossessed of the relevant land.",
+      "scope": {
+        "place": "Exact residence and parcel interests to be separated",
+        "date": "29–30 November 1988 as recorded in the owner's research chronology; present status"
+      },
+      "status": "provisional",
+      "grounds": [
+        "OWNER-POSITION-002"
+      ],
+      "limits": "Verify each event date and distinguish physical displacement, occupation, title, possession and current legal remedies. As at 31 December 2026, 29–30 November 1988 is 38 years elapsed and touches 39 calendar years inclusively; the '40th consecutive year' phrasing needs its own counting convention."
+    }
+  ],
+  "source_families": [
+    {
+      "id": "SF-1987-JUDGMENT",
+      "label": "BP Properties Ltd v Buckler [1987] EWCA Civ 2",
+      "primary_reference": "EV-0080",
+      "public_url": "https://www.bailii.org/ew/cases/EWCA/Civ/1987/2.html",
+      "role": "Primary source for what the Court of Appeal decided and recited.",
+      "independence": "One original judgment source for the Court's own text and for its recitals of earlier events."
+    },
+    {
+      "id": "SF-1955-1962-ORDERS-RECITALS",
+      "label": "Earlier orders and execution records as currently represented by judgment recitals",
+      "primary_references": [
+        "EV-0032",
+        "EV-0034",
+        "EV-0041"
+      ],
+      "role": "Current catalogue records say the underlying 1955 order, execution return and 1962 order are known through EV-0080 or require independent inspection.",
+      "independence": "Do not count these entries as independent primary documents alongside EV-0080 until an original copy or separate source is inspected."
+    }
+  ],
+  "method_constraints": [
+    "Keep occupation, tenancy, licence, possession, registered title, beneficial ownership, customary rights and other proprietary interests distinct.",
+    "Keep provisional parcel A/B/C and A1/A2/A3 crosswalks separate from c.1841 tithe plots until original plans and schedules are reconciled.",
+    "Keep the fresh 1974 action distinct from the 1962 action and possession order.",
+    "Record source silence separately from a searched, complete and expected-but-empty record.",
+    "Keep the strongest owner hypothesis and strongest alternative explanations live.",
+    "Do not infer coordination from chronology or correlation alone.",
+    "Do not count repeated recitals, copies or derivative database entries as independent sources.",
+    "Do not use authority, status or institutional prestige as a substitute for source competence and independence.",
+    "Do not assign a probability without a justified candidate space, reference, constraints and channel model.",
+    "Do not turn a research allegation into a statement of established criminal conduct."
+  ],
+  "probability_model": {
+    "status": "not_specified",
+    "reason": "The current case pack does not yet define a complete candidate space, calibrated evidence-channel likelihoods, or a justified reference measure. Preserve the feasible answer set rather than manufacture prior probabilities."
+  },
+  "human_ai_review": {
+    "owner_position": "Owner's leading hypothesis family is recorded in HYP-001 and OWNER-POSITION-001..003; owner and AI views must be stored separately.",
+    "human_assessment_status": "owner position recorded; proposition-by-proposition assessment pending",
+    "ai_assessment_status": "independent MU assessment pending; this JSON is a specification, not a claim that the AI has completed a full source audit",
+    "alignment_rule": "Compare independent assessments only after both refer to the same versioned source bundle and proposition scope. Record reasons and evidence that would change each assessment."
+  },
+  "open_questions": [
+    "Which exact parcel / proprietary interest is asserted to have survived the 1974 proceedings, and what original title instrument and plan identify it?",
+    "What original court records survive for the 1962 order, September 1974 enforcement application, the adjourned 1974 action and its uncompleted procedural steps?",
+    "What do the original 1938 conveyance, its plan, and the 1939 agreement prove about the distinct parcels?",
+    "What are the exact legal and physical boundaries of provisional parcels A, A2, B and C, and how do they map to original plans and tithe plots?",
+    "What source chain supports each generation in the claimed family continuity from 1667?",
+    "Which exact archaeological site and cemetery footprint overlaps the residential development, and how is the comparative 'largest in Wales' claim established?",
+    "Which public bodies acted in what capacity, under what powers, and what records show information-sharing, decision-making, omission or coordination?",
+    "What dated event starts the owner's displacement-duration count, and what counting convention does '40th consecutive year' use?"
+  ],
+  "notices": {
+    "not_legal_opinion": "The case pack is a research and reasoning structure, not a legal opinion or adjudication.",
+    "not_finding_of_crime": "No criminal allegation is a finding of fact by virtue of its inclusion here.",
+    "not_complete": "This is the first version and must be expanded from the central catalogue and original source inspection.",
+    "all_applications": "All application views and agents must resolve claims and evidence back to this shared case specification; they must not keep competing verdict copies."
+  }
+}
