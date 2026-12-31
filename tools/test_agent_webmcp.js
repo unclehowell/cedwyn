@@ -75,6 +75,13 @@ async function main() {
   vm.runInNewContext(source, {
     window, document, navigator: {}, location, URL, console: quietConsole,
     fetch: async (url) => {
+      if (String(url).includes('/epistemology/bp-v-buckler-problem.json')) {
+        return {
+          ok: true,
+          headers: { get: () => 'application/json' },
+          text: async () => 'x'.repeat(35000)
+        };
+      }
       if (String(url).endsWith('/nomenclature/lexicon.json')) {
         return {
           ok: true,
@@ -124,6 +131,12 @@ async function main() {
   }
   assert.equal(clientLoads, 0, 'catalogue client must load only when called');
 
+  const caseProblemTool = registered.find(item => item.name === 'get_bp_v_buckler_case_problem');
+  assert.ok(caseProblemTool, 'MU case problem tool should be registered');
+  const caseProblem = await caseProblemTool.execute({}, {});
+  assert.equal(caseProblem.chars, 35000, 'the complete MU case problem must not be truncated at the generic 30k resource limit');
+  assert.equal(caseProblem.path, '/epistemology/bp-v-buckler-problem.json');
+
   const nomenclatureTool = registered.find(item => item.name === 'search_cedwyn_nomenclature');
   assert.ok(nomenclatureTool, 'nomenclature search tool should be registered');
   const nomenclatureResult = await nomenclatureTool.execute({ q: 'Llandough-juxta-Barry' }, {});
@@ -142,6 +155,6 @@ async function main() {
   assert.equal(result.record.assessment.interpretation, 'Interpretation kept separate.');
   assert.equal(clientLoads, 1, 'registered tool should lazy-load the catalogue client');
   assert.ok(queries.length >= 5, 'registered tool must issue central database queries');
-  console.log('WebMCP smoke test passed: 21 registered and verified, including shared MU case resources, nomenclature lookup and flow-watch resources; Level 1 record read through registered tool.');
+  console.log('WebMCP smoke test passed: 21 registered and verified, including shared MU case resources (including a 35k untruncated case read), nomenclature lookup and flow-watch resources; Level 1 record read through registered tool.');
 }
 main().catch(err => { console.error(err); process.exitCode = 1; });
