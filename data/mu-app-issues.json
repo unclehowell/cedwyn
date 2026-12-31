@@ -227,6 +227,118 @@
       "status": "tracked_issue_open",
       "issue_number": 20,
       "url": "https://github.com/unclehowell/cedwyn-kissed-frogs/issues/20"
+    },
+    "unclehowell/cedwyn-that-old-chestnut": {
+      "app": "That Old Chestnut",
+      "page": "/that-old-chestnut/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 20,
+      "url": "https://github.com/unclehowell/cedwyn-that-old-chestnut/issues/20"
+    },
+    "unclehowell/cedwyn-blog": {
+      "app": "Blog",
+      "page": "/blog/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 25,
+      "url": "https://github.com/unclehowell/cedwyn-blog/issues/25"
+    },
+    "unclehowell/cedwyn-nomenclature": {
+      "app": "Nomenclature",
+      "page": "/nomenclature/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 28,
+      "url": "https://github.com/unclehowell/cedwyn-nomenclature/issues/28"
+    },
+    "unclehowell/cedwyn-maps": {
+      "app": "Map Room",
+      "page": "/maps/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 24,
+      "url": "https://github.com/unclehowell/cedwyn-maps/issues/24"
+    },
+    "unclehowell/cedwyn-docs": {
+      "app": "Docs / Evidence Catalogue",
+      "page": "/docs/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 36,
+      "url": "https://github.com/unclehowell/cedwyn-docs/issues/36"
+    },
+    "unclehowell/cedwyn-wayback": {
+      "app": "Wayback Vault",
+      "page": "/wayback/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 17,
+      "url": "https://github.com/unclehowell/cedwyn-wayback/issues/17"
+    },
+    "unclehowell/cedwyn-ebooks": {
+      "app": "E-book Shelf",
+      "page": "/ebooks/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 31,
+      "url": "https://github.com/unclehowell/cedwyn-ebooks/issues/31"
+    },
+    "unclehowell/cedwyn-infographic": {
+      "app": "Land Changing Hands",
+      "page": "/infographic/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 7,
+      "url": "https://github.com/unclehowell/cedwyn-infographic/issues/7"
+    },
+    "unclehowell/cedwyn-qa": {
+      "app": "Q&A Hall",
+      "page": "/qa/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 34,
+      "url": "https://github.com/unclehowell/cedwyn-qa/issues/34"
+    },
+    "unclehowell/cedwyn-whattheydontsay": {
+      "app": "What They Don't Say",
+      "page": "/whattheydontsay/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 9,
+      "url": "https://github.com/unclehowell/cedwyn-whattheydontsay/issues/9"
+    },
+    "unclehowell/cedwyn-nft-art": {
+      "app": "NFT Art",
+      "page": "/nft-art/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 7,
+      "url": "https://github.com/unclehowell/cedwyn-nft-art/issues/7"
+    },
+    "unclehowell/cedwyn-shop": {
+      "app": "Gift Shop",
+      "page": "/shop/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 25,
+      "url": "https://github.com/unclehowell/cedwyn-shop/issues/25"
+    },
+    "unclehowell/cedwyn-fb": {
+      "app": "Farm Album",
+      "page": "/fb/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 22,
+      "url": "https://github.com/unclehowell/cedwyn-fb/issues/22"
+    },
+    "unclehowell/cedwyn-emails": {
+      "app": "Post Office & Calendar",
+      "page": "/email/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 10,
+      "url": "https://github.com/unclehowell/cedwyn-emails/issues/10"
     }
   }
 }
