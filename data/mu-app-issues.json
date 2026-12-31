@@ -451,6 +451,118 @@
       "status": "tracked_issue_open",
       "issue_number": 8,
       "url": "https://github.com/unclehowell/cedwyn-storytime/issues/8"
+    },
+    "unclehowell/cedwyn-molt": {
+      "app": "Molt",
+      "page": "/molt/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 5,
+      "url": "https://github.com/unclehowell/cedwyn-molt/issues/5"
+    },
+    "unclehowell/cedwyn-gifts": {
+      "app": "Gifts",
+      "page": "/gifts/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 3,
+      "url": "https://github.com/unclehowell/cedwyn-gifts/issues/3"
+    },
+    "unclehowell/cedwyn-erp": {
+      "app": "ERP",
+      "page": "/erp/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 6,
+      "url": "https://github.com/unclehowell/cedwyn-erp/issues/6"
+    },
+    "unclehowell/cedwyn-military": {
+      "app": "Military",
+      "page": "/military/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 7,
+      "url": "https://github.com/unclehowell/cedwyn-military/issues/7"
+    },
+    "unclehowell/cedwyn-gallery": {
+      "app": "Gallery",
+      "page": "/gallery/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 8,
+      "url": "https://github.com/unclehowell/cedwyn-gallery/issues/8"
+    },
+    "unclehowell/cedwyn-internetarchive": {
+      "app": "Internet Archive Sources",
+      "page": "/internetarchive/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 5,
+      "url": "https://github.com/unclehowell/cedwyn-internetarchive/issues/5"
+    },
+    "unclehowell/terrain": {
+      "app": "Terrain",
+      "page": "/terrain/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 9,
+      "url": "https://github.com/unclehowell/terrain/issues/9"
+    },
+    "unclehowell/cedwyn-records": {
+      "app": "Primary Records",
+      "page": "/records/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 7,
+      "url": "https://github.com/unclehowell/cedwyn-records/issues/7"
+    },
+    "unclehowell/cedwyn-meeting": {
+      "app": "The Council Chamber",
+      "page": "/2026-10-22/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 6,
+      "url": "https://github.com/unclehowell/cedwyn-meeting/issues/6"
+    },
+    "unclehowell/cedwyn-documentary": {
+      "app": "Cedwyn documentary",
+      "page": "/documentary/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 32,
+      "url": "https://github.com/unclehowell/cedwyn-documentary/issues/32"
+    },
+    "unclehowell/cedwyn-settings": {
+      "app": "Display settings",
+      "page": "/settings/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 3,
+      "url": "https://github.com/unclehowell/cedwyn-settings/issues/3"
+    },
+    "unclehowell/cedwyn-releases": {
+      "app": "The Release Machine",
+      "page": "/releases/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 7,
+      "url": "https://github.com/unclehowell/cedwyn-releases/issues/7"
+    },
+    "unclehowell/coming-soon-57": {
+      "app": "Language Forensics",
+      "page": "/language-forensics/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 8,
+      "url": "https://github.com/unclehowell/coming-soon-57/issues/8"
+    },
+    "unclehowell/cedwyn-uptime": {
+      "app": "Uptime",
+      "page": "/uptime/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 4,
+      "url": "https://github.com/unclehowell/cedwyn-uptime/issues/4"
     }
   }
 }
