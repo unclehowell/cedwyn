@@ -88,3 +88,16 @@ The inventory presently records 70 app repositories plus the central Cedwyn repo
 ## What this is not
 
 This is not a finding that fraud, conspiracy or criminal liability has been proved. It is not an institutional presumption of innocence treated as evidence either. It is a disciplined structure for testing every relevant explanation against the full record, including evidence that supports the owner's account and evidence that cuts against it.
+
+
+## Version 0.2 — explicit convergence and assessment contract
+
+The machine-readable case is now version 0.2.0. The four current hypotheses are a starter set, **not certified exhaustive**. A human or AI reviewer may add an omitted explanation when there are grounds for it. Agreement among the initial four is not proof against an omitted fifth.
+
+Every assessment is tied to a frozen problem version, exact proposition scope, evidence-bundle version and hash, sources actually inspected, inference-rule version and candidate-domain version. It records the complete answer set, status, supporting and contrary grounds, source-family dependencies, assumptions, unresolved questions and the evidence that would change the review.
+
+The protocol records human-owner, independent-human and AI-model assessments separately. They are compared only after each has independently assessed the same proposition and grounds. A disagreement is classified (source access, transcription, scope, candidate domain, rule, source independence, prior/reference, calibration, causal structure or unresolved underdetermination) rather than averaged away. Assessments are append-only.
+
+Convergence is expressly conditional: the truth must be represented, not excluded by an unjustified zero-support assumption, reached through reliable and sufficiently informative channels, and distinguishable from alternatives. If the candidates are observationally equivalent, the answer stays set-valued and the report asks for a discriminating record. No probability is supplied for the overall case because a justified reference distribution and calibrated channel model are not yet specified.
+
+The case pack also cross-links the existing [TT-0001 title-theory model](../data/title-theory.json), [Level 2 observations](../data/observations.json) and the [1000 Cuts chronology](/thousand-cuts/). These remain related models and derived views, not replacements for Level 1 source artifacts.
