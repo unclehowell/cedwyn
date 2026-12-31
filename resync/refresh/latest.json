@@ -1,23 +1,23 @@
 {
  "schema": "cedwyn-webapps-refresh/1.0",
- "date": "2026-12-28",
- "at": "2026-12-28T17:15:08Z",
+ "date": "2026-12-31",
+ "at": "2026-12-31T14:53:58Z",
  "central_catalogue": {
   "api_status": 200,
-  "total": 2668,
+  "total": 2670,
   "kinds": {
-   "artifact": 26,
-   "catalogue_candidate": 9,
    "email": 1138,
-   "evidence": 824,
-   "forensic_assessment": 64,
+   "evidence": 825,
+   "wiki_page": 269,
    "media": 229,
    "missing_record": 87,
-   "person": 12,
+   "forensic_assessment": 64,
+   "artifact": 26,
+   "person": 13,
+   "catalogue_candidate": 9,
    "place": 6,
    "research_page": 3,
-   "test_document": 1,
-   "wiki_page": 269
+   "test_document": 1
   },
   "core_record_files": null
  },
