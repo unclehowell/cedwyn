@@ -2,7 +2,7 @@
   "schema": "cedwyn_mu_app_issues/v1",
   "master_issue": "https://github.com/unclehowell/cedwyn/issues/636",
   "generated_at": "2026-12-31",
-  "note": "Tracked adoption issues are not evidence of implementation or production verification. Status changes only when the app PR and built route are checked.",
+  "note": "Tracked adoption issues are not evidence of implementation or production verification. Status changes only when the app PR and built route are checked. In addition, nine directly connected supporting repositories are tracked separately; seven have their own adoption issue and two have GitHub Issues disabled and are centrally tracked by #636.",
   "issues": {
     "unclehowell/cedwyn-wales-3d": {
       "app": "Wales 3D world",
@@ -563,6 +563,67 @@
       "status": "tracked_issue_open",
       "issue_number": 4,
       "url": "https://github.com/unclehowell/cedwyn-uptime/issues/4"
+    }
+  },
+  "supporting_repositories": {
+    "unclehowell/BucklerFamilyFarm": {
+      "role": "Primary Great House Farm / Tŷ Mawr family-estate website source",
+      "status": "tracked_issue_open",
+      "issue_number": 18,
+      "url": "https://github.com/unclehowell/BucklerFamilyFarm/issues/18",
+      "page": "https://bucklerfamily.estate/",
+      "note": "Preserve Trust and Family IP/licensing terms; no right to copy, adapt or sublicense is implied."
+    },
+    "unclehowell/cedwyn-movie": {
+      "role": "Documentary film storage and source-linked scripts/manifests",
+      "status": "issues_disabled_central_tracking",
+      "url": null,
+      "note": "Repository has GitHub Issues disabled (API 410); centrally tracked by issue #636."
+    },
+    "unclehowell/cedwyn-studios": {
+      "role": "Documentary scene/shot packages and production manifests",
+      "status": "tracked_issue_open",
+      "issue_number": 6,
+      "url": "https://github.com/unclehowell/cedwyn-studios/issues/6"
+    },
+    "unclehowell/cedwyn-navigator": {
+      "role": "Estate landing page and shared app navigation",
+      "status": "tracked_issue_open",
+      "issue_number": 9,
+      "url": "https://github.com/unclehowell/cedwyn-navigator/issues/9"
+    },
+    "unclehowell/ghf-contradiction-flywheel": {
+      "role": "Institutional records and contradiction research loop",
+      "status": "tracked_issue_open",
+      "issue_number": 3,
+      "url": "https://github.com/unclehowell/ghf-contradiction-flywheel/issues/3",
+      "note": "Private repo; keep correspondence and personal information private. Challenge absolutist legal slogans through proposition-level analysis."
+    },
+    "unclehowell/sitrep": {
+      "role": "Estate-wide project status and cross-system situation reporting",
+      "status": "tracked_issue_open",
+      "issue_number": 1,
+      "url": "https://github.com/unclehowell/sitrep/issues/1"
+    },
+    "unclehowell/cclerk": {
+      "role": "Clerk / record and correspondence support app (exact route/purpose to verify)",
+      "status": "tracked_issue_open",
+      "issue_number": 3,
+      "url": "https://github.com/unclehowell/cclerk/issues/3",
+      "note": "Issue requires route and data-boundary verification before asserting live coverage."
+    },
+    "unclehowell/dartboard": {
+      "role": "Legacy rights/options/action tracking app (route and successor to verify)",
+      "status": "tracked_issue_open",
+      "issue_number": 3,
+      "url": "https://github.com/unclehowell/dartboard/issues/3",
+      "note": "Separate from cedwyn-dartboard; establish whether legacy route remains active."
+    },
+    "unclehowell/unclehowell.github.io": {
+      "role": "GitHub Pages host including catalogue.bucklerfamily.estate",
+      "status": "issues_disabled_central_tracking",
+      "url": null,
+      "note": "Repository has GitHub Issues disabled (API 410); central catalogue browser is tracked by issue #636. Do not alter unrelated financecheque.uk pages."
     }
   }
 }
