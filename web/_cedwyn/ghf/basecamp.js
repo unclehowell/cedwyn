@@ -552,6 +552,9 @@
       // "E-books" link in every menu, in this scope (/wales/ebooks/, /argentina/ebooks/). Not a strip, chip or button. - Sion's Tab agent
       var ebp = (location.pathname.match(/^\/(wales|argentina)\//) || [])[1], ebl = mk("a", "ghf-v2-dhome", { cy: "E-lyfrau", es: "E-libros" }[lg()] || "E-books");
       ebl.href = (ebp ? "/" + ebp : "") + "/ebooks/"; ebl.setAttribute("data-cw-menu-link", "ebooks"); inn.appendChild(ebl);
+      // Shared human–AI case protocol: one visible route from every app to the common BP v Buckler reasoning record.
+      var mt = { cy: "Y cofnod a'r rhesymu cyffredin", es: "Caso y razonamiento compartidos" }[lg()] || "Shared case & reasoning";
+      var mu = mk("a", "ghf-v2-dhome", mt); mu.href = "/epistemology/"; mu.setAttribute("data-cw-menu-link", "epistemology"); inn.appendChild(mu);
     }
     function openDrawer() {
       if (!drawer) {
