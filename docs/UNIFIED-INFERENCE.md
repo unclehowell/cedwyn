@@ -186,3 +186,93 @@ Agents initially read this structure. Contributions and proposed changes remain 
 - Rafailov et al., [Direct Preference Optimization](https://arxiv.org/abs/2305.18290): DPO's relationship to preference labels and RLHF.
 
 This document is a design specification, not a finding of fact about any disputed historical event. The claims, tests and public presentation must be implemented and verified against the live evidence catalogue before the work is described as complete.
+
+
+---
+
+## 11. Estate-wide human–AI convergence: the actual target
+
+This is an application across the whole BucklerFamily.Estate system and every scoped repository, not a standalone Cedwyn feature.
+
+The human owner and AI agents are to share an inferential protocol and a versioned historical problem specification. The aim is not to merge biological and machine cognition, claim machine consciousness, or force identical private experiences. It is to make every public historical answer depend on the same disclosed problem, grounds, consequence rules, answer distinctions and update protocol.
+
+The companion paper's inference problem is not just “facts plus a question”. It is the full tuple:
+
+[
+\Pi=(\mathcal L,\mathcal H,\mathcal C,\vdash,\mathcal Q,\mathcal O,\sim)
+]
+
+where the language, candidate domain, premises/constraints, consequence relation, question, output form and rule for answer-equivalence are all part of the problem. Each of these choices carries its grounds. Equivalent descriptions should produce equivalent answers; working labels, coordinates, search order or priors must not silently change the result.
+
+**The complete answer is set-valued where necessary.** Preserve every supported alternative, and record empty or unattained cases rather than inventing a point answer. A narrow candidate class cannot prove that an omitted hypothesis is false.
+
+### Convergence conditions
+
+The paper's convergence result is conditional. For historical work, check separately:
+
+- **Realisability:** does the candidate model actually include the true explanation?
+- **Support:** has the evidence/reference structure assigned the truth any standing, or has an arbitrary assumption excluded it?
+- **Channel integrity:** are the records, witnesses and disclosures reliable for the proposition at issue?
+- **Sampling/stability:** are the observations sufficiently informative and collected in a way the model assumes?
+- **Distinguishability:** do the rival hypotheses predict different observable records or outcomes?
+
+If two accounts predict exactly the same available observations, further repetition of those observations cannot distinguish them. The correct output is the full equivalence class and a proposal for a discriminating record/test. If a hypothesis was omitted, widen the candidate class; do not mistake convergence inside a restricted model for discovery of the truth.
+
+### Human–AI social epistemology
+
+The paper's social-epistemology section is central to this project. It identifies evidence access, reference/prior families, model/representation classes, source dependence and calibration, and computational access as sources of rational disagreement. Correlated records from one common origin must not be multiplied as independent corroboration. Institutional status or family affiliation is not a substitute for source-relevant competence, independence and channel reliability.
+
+For each proposition, keep an owner-position field and an independent AI assessment separate. The owner-position field faithfully records the human's current thesis, including the strongest version of the alleged coordinated land seizure involving fraud, concealment and public/government participation. It is a hypothesis and source of research direction, not itself a primary document proving the allegation. The AI must neither suppress the thesis because it challenges institutions nor accept it because the owner asserts it. Both must be able to update when the same relevant grounds change.
+
+Agreement theorems in social epistemology have explicit conditions (for example common priors and common knowledge of posteriors). Those conditions must be checked, not assumed. “We both saw a page” is not common knowledge of all evidence, source dependence, model assumptions and posterior assessments.
+
+### AI alignment and the reference policy
+
+The paper's alignment section separates the reference policy, value/reward model, temperature/cost and optimisation protocol. A KL-regularised policy has the form:
+
+[
+\pi^*(a)\propto\pi_{\mathrm{ref}}(a)\exp(Q(a)/\tau).
+]
+
+The reference determines which actions are available; the reward/value model ranks them; the cost parameter controls departure from the reference. In RLHF, preference data enters through a reward-model channel. This is not a truth oracle. DPO/RLHF can align behaviour with labelled preferences while leaving the historical truth of a proposition untouched.
+
+For this estate project, the reference is the declared source-and-reasoning contract, not a demand to endorse the owner's preferred answer. Optimise for provenance fidelity, complete answers, calibrated uncertainty, contradiction detection, explicit source dependence, correction when contradicted, and transparent uncertainty. Never optimise for agreement with a person or institution as a substitute for those properties.
+
+The paper also treats algorithmic opacity as an audit cost: accuracy and auditability are separate. An AI answer must show its evidence route and disclose when internal processing cannot be independently inspected.
+
+### Causal claims
+
+A timeline or correlation does not by itself prove coordination. Each causal claim must identify candidate actors, actions, mechanism, timing, communication/authority pathway, affected parcel, counterfactual or discriminating evidence, and alternative causal structures. Public-body involvement can mean many different things—title holding, planning, finance, enforcement, registration, advice, omission or deliberate coordination—and each proposition must be separately scoped.
+
+The strongest version of a criminal-racket hypothesis must be tested with the same seriousness as the strongest non-conspiratorial account. An innocent explanation must not be treated as established merely because it is institutionally convenient; a criminal explanation must not be treated as established merely because events form a troubling pattern.
+
+### The singularity / alignment objective
+
+The owner's term “singularity” is recorded as the aspiration for convergence of the human and AI reasoning process on one shared, auditable historical account. The formal MU paper supplies a common inferential discipline and conditional convergence results; it does not prove that biological and machine brains literally merge, that consciousness is shared, or that a technological singularity is guaranteed. The implementation target here is **one evidence-grounded answer protocol, one provenance graph and explicit comparison of human and AI assessments**.
+
+## 12. The actual Buckler case: proposition-level treatment
+
+The owner's leading account is recorded in its strongest testable form, with no conclusion preloaded:
+
+> A coordinated scheme by private and/or public actors used fraudulent or misleading instruments, concealment, institutional powers or proceedings to acquire or consolidate control over ancestral Williams–Buckler land, displace its custodians, and enable development that destroyed or built over a major medieval burial landscape.
+
+This is a hypothesis family, not one indivisible proposition. Split at least into: family continuity/custodianship; ancestral relationship; legal and beneficial interests; each parcel boundary; each transaction; document authenticity; disclosure/notice; procedural treatment; actor knowledge/intent; causal coordination; public-body role; archaeological identity and impact; displacement; and remedies.
+
+The strongest alternative accounts must remain live too: ordinary lawful conveyances/registrations and possession proceedings; separate but uncoordinated administrative/legal errors; a mixture of lawful transactions with particular procedural defects or actor-specific misconduct; and a parcel-specific explanation that does not imply one estate-wide scheme. The alternatives are not necessarily mutually exclusive.
+
+The word “indigenous” requires an explicit historical, genealogical, legal or cultural definition. Long family association alone does not settle that classification. “Ancestral birthland”, custodianship, beneficial interest, freehold, occupation and statutory possessory title are not interchangeable concepts.
+
+The 1974 litigation must be modelled as two separate procedural paths:
+- the fresh 1974 action for possession and mesne profits, adjourned part-heard on 3 July for a formal defence and recorded in the 1987 judgment as never finally heard;
+- the 1962 action and 11 December 1962 possession order, with leave to enforce granted on 19 September 1974.
+
+The Court of Appeal's 1987 reasoning on the farmhouse and garden addressed the second path and held the landlord's title had not been extinguished by 31 October 1974 because the timely 1962 proceedings and order remained enforceable. That holding must not be erased. Nor should it be overextended to an independently identified parcel or interest the appeal did not decide. A separate owner contention that the last parcel's ownership was not legally extinguished by 1974 must be represented with its exact parcel, source title, cause of action, proceedings and legal rule before any conclusion is entered.
+
+The family-custodianship period, date of displacement, “40th consecutive year” formulation, burial-site superlative, burial count and exact housing footprint each need their own dated, source-qualified propositions. Elapsed time must use an explicit counting convention; archaeology must identify the relevant site and compare like-for-like Welsh medieval burial sites before using “largest”.
+
+## 13. All-applications adoption
+
+The common model belongs in the central repository and is surfaced consistently across every registered application. The current split manifest has 70 app-repository entries and the central Cedwyn repo is the 71st repository in the project scope. The theme registry currently lists 66 source themes; `data/site-areas.json` reports 46 source themes / 41 visitor areas, so the counts and mappings must be reconciled before declaring coverage.
+
+Each app receives a role-specific adapter and repository issue/PR where appropriate. Its interface may vary, but its source references, claim IDs, statuses and reasoning paths must resolve to the same central case pack. Machine-facing agent instructions and tools must make the common protocol available on every built page. An app must not store a contradictory private historical verdict.
+
