@@ -48,7 +48,10 @@
   "ACADEMY/BOUNDARIES.md",
   "ACADEMY/CHECK.md",
   "ACADEMY/WORK.md",
-  "ACADEMY/CONTRIBUTING.md"
+  "ACADEMY/CONTRIBUTING.md",
+  "/epistemology/UNIFIED-INFERENCE.md",
+  "/epistemology/BP-V-BUCKLER-MU-CASE-PACK.md",
+  "/epistemology/bp-v-buckler-problem.json"
  ],
  "thirty_minute_path": "ONBOARDING.md",
  "rules": {
@@ -5779,10 +5782,43 @@
    },
    "access": "public metadata only; privileged data/actions require the acting agent's own authorised connectors",
    "github_issues": "https://github.com/unclehowell/cedwyn/issues"
+  },
+  "mu_epistemology": {
+   "protocol": "/epistemology/",
+   "problem": "/epistemology/bp-v-buckler-problem.json",
+   "registry": "/epistemology/applications.json",
+   "webmcp_tools": [
+    "get_mu_inference_contract",
+    "get_bp_v_buckler_case_problem",
+    "get_bp_v_buckler_case_pack",
+    "get_mu_application_registry"
+   ]
   }
  },
  "work_authority": "GitHub Issues",
  "work_index": "/academy/work.json",
  "work_index_only": true,
- "private_correspondence_authority": "HubSpot: recipient-facing drafts and exact-version correspondence review only"
+ "private_correspondence_authority": "HubSpot: recipient-facing drafts and exact-version correspondence review only",
+ "inference_protocol": {
+  "name": "MU / Epistemic Zero — BP v Buckler",
+  "principle": "Consistent inference is possible. Assume nothing beyond what the constraints demand.",
+  "entry": "/epistemology/",
+  "contract": "/epistemology/UNIFIED-INFERENCE.md",
+  "case_pack": "/epistemology/BP-V-BUCKLER-MU-CASE-PACK.md",
+  "problem": "/epistemology/bp-v-buckler-problem.json",
+  "app_registry": "/epistemology/applications.json",
+  "master_issue": "https://github.com/unclehowell/cedwyn/issues/636",
+  "rules": [
+   "Use the same versioned proposition scope, evidence grounds and consequence rules as other agents.",
+   "Preserve all answers supported by the stated grounds; do not force a point answer where alternatives remain.",
+   "Preserve the owner's leading land-seizure / fraud / concealment / public-involvement account as an attributed testable hypothesis, neither suppressing nor treating it as established fact.",
+   "Keep the fresh 1974 action separate from the 1962 possession order and September 1974 enforcement; do not generalise the farmhouse/garden holding to an unidentified parcel.",
+   "Track source origins and do not double-count repeated recitals, copies or derivatives.",
+   "Do not infer criminality, coordination, concealment or government complicity from chronology or institutional involvement alone.",
+   "Do not invent priors or probability estimates; specify reference, constraints and channel assumptions before KL or MaxEnt.",
+   "DPO/RLHF preference optimisation is not a truth test. Compare independent human and AI assessments against the same versioned grounds without forced agreement.",
+   "Preserve counter-evidence, alternatives, uncertainty, disagreements and audit history."
+  ],
+  "status": "case specification and common protocol available; application integration remains tracked per repository and must not be claimed complete until build/live verification."
+ }
 }
