@@ -700,7 +700,9 @@
       return r.text().then(function (body) {
         var text = body;
         if (ct.indexOf('html') >= 0) text = textFromHtml(body);
-        if (text.length > MAX_CHARS) text = text.slice(0, MAX_CHARS) + '\n…[truncated at ' + MAX_CHARS + ' chars]';
+        // The canonical MU problem is a structured case pack; allow it more room than ordinary page reads.
+        var limit = path.indexOf('/epistemology/') === 0 ? 50000 : MAX_CHARS;
+        if (text.length > limit) text = text.slice(0, limit) + '\n…[truncated at ' + limit + ' chars]';
         return { path: path, contentType: ct, chars: text.length, text: text };
       });
     });
