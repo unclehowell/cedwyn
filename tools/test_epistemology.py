@@ -37,6 +37,22 @@ with tempfile.TemporaryDirectory() as tmp:
     assert apps["counts"]["scoped_repositories_including_central"] == 71
     assert sum(1 for row in apps["applications"] if row["integration_status"] == "tracked_issue_open") == 70
     assert all(row["github_issue"] for row in apps["applications"])
+    assert apps["counts"]["case_supporting_repositories"] == 9
+    assert apps["counts"]["all_case_repositories_monitored"] == 80
+    assert apps["counts"]["supporting_repositories_with_own_issues"] == 7
+    assert apps["counts"]["supporting_repositories_centrally_tracked_issue_disabled"] == 2
+    assert len(apps["supporting_repositories"]) == 9
+    assert {x["repo"] for x in apps["supporting_repositories"]} >= {
+        "unclehowell/BucklerFamilyFarm",
+        "unclehowell/cedwyn-movie",
+        "unclehowell/cedwyn-studios",
+        "unclehowell/cedwyn-navigator",
+        "unclehowell/ghf-contradiction-flywheel",
+        "unclehowell/sitrep",
+        "unclehowell/cclerk",
+        "unclehowell/dartboard",
+        "unclehowell/unclehowell.github.io"
+    }
 
     # The human entry point must be reachable from the shared menu used across the app pages.
     basecamp = (ROOT / "web" / "_cedwyn" / "ghf" / "basecamp.js").read_text(encoding="utf-8")
@@ -45,4 +61,4 @@ with tempfile.TemporaryDirectory() as tmp:
     assert 'var V = "?v=2.1.26"' in boot
     selfcontain = (ROOT / "tools" / "selfcontain.py").read_text(encoding="utf-8")
     assert "ghf-boot.js?v=2.1.31" in selfcontain
-print("Epistemology publication test passed: 70 app issue links, 71 scoped repositories and common human navigation.")
+print("Epistemology publication test passed: 70 app issue links, 71 app/core repositories, 9 supporting repositories and common human navigation.")
