@@ -31,4 +31,12 @@ with tempfile.TemporaryDirectory() as tmp:
     assert apps["counts"]["scoped_repositories_including_central"] == 71
     assert sum(1 for row in apps["applications"] if row["integration_status"] == "tracked_issue_open") == 70
     assert all(row["github_issue"] for row in apps["applications"])
-print("Epistemology publication test passed: 70 app issue links, 71 scoped repositories.")
+
+    # The human entry point must be reachable from the shared menu used across the app pages.
+    basecamp = (ROOT / "web" / "_cedwyn" / "ghf" / "basecamp.js").read_text(encoding="utf-8")
+    assert 'mu.href = "/epistemology/"' in basecamp
+    boot = (ROOT / "web" / "_cedwyn" / "ghf" / "ghf-boot.js").read_text(encoding="utf-8")
+    assert 'var V = "?v=2.1.26"' in boot
+    selfcontain = (ROOT / "tools" / "selfcontain.py").read_text(encoding="utf-8")
+    assert "ghf-boot.js?v=2.1.31" in selfcontain
+print("Epistemology publication test passed: 70 app issue links, 71 scoped repositories and common human navigation.")
