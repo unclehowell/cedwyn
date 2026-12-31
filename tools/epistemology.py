@@ -35,9 +35,11 @@ def run(dist):
         modes[mode] = modes.get(mode, 0) + 1
 
     issue_index_path = ROOT / "data" / "mu-app-issues.json"
-    issue_index = {}
+    issue_doc = {}
     if issue_index_path.is_file():
-        issue_index = json.loads(issue_index_path.read_text(encoding="utf-8")).get("issues", {})
+        issue_doc = json.loads(issue_index_path.read_text(encoding="utf-8"))
+    issue_index = issue_doc.get("issues", {})
+    support_index = issue_doc.get("supporting_repositories", {})
     app_rows = []
     for app in apps:
         repo = app.get("repo", "")
@@ -51,6 +53,17 @@ def run(dist):
             "integration_status": issue.get("status", "not_started"),
             "github_issue": issue.get("url"),
             "notes": issue.get("notes")
+        })
+
+    supporting_rows = []
+    for repo, item in sorted(support_index.items()):
+        supporting_rows.append({
+            "repo": repo,
+            "role": item.get("role"),
+            "page": item.get("page"),
+            "integration_status": item.get("status", "not_started"),
+            "github_issue": item.get("url"),
+            "notes": item.get("note")
         })
 
     registry = {
@@ -68,16 +81,21 @@ def run(dist):
             "app_repositories_by_mode": modes,
             "central_repository_included_in_project_total": True,
             "scoped_repositories_including_central": len(apps) + 1,
+            "case_supporting_repositories": len(supporting_rows),
+            "all_case_repositories_monitored": len(apps) + 1 + len(supporting_rows),
+            "supporting_repositories_with_own_issues": sum(1 for x in supporting_rows if x.get("github_issue")),
+            "supporting_repositories_centrally_tracked_issue_disabled": sum(1 for x in supporting_rows if not x.get("github_issue")),
             "source_themes": len(themes.get("themes", [])),
             "visitor_areas_as_recorded": areas.get("area_count"),
             "source_themes_as_recorded_by_visitor_areas": areas.get("source_theme_count")
         },
         "inventory_warning": "The split manifest, theme registry and visitor-area manifest currently report different counts. These values are shown separately and must be reconciled before estate-wide coverage is declared.",
         "principle": "One central historical case model; role-specific app views; no independent app verdict stores.",
-        "applications": app_rows
+        "applications": app_rows,
+        "supporting_repositories": supporting_rows
     }
     (out / "applications.json").write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("epistemology: published case pack, inference contract and", len(app_rows), "application rows")
+    print("epistemology: published case pack,", len(app_rows), "app rows and", len(supporting_rows), "support repositories")
     return registry
 
 if __name__ == "__main__":
