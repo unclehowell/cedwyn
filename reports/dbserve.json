@@ -1,5 +1,5 @@
 {
- "db_version": "51effef48321",
+ "db_version": "df4dc04cc2a5",
  "paths_served_from_db": 8476,
  "blobs": 5500,
  "files_dropped": {
@@ -11,10 +11,10 @@
  "bytes_dropped": {
   "document": 1254214110,
   "image": 135448970,
-  "data": 48665201,
+  "data": 48664583,
   "audio": 14922925
  },
- "bytes_dropped_total": 1453251206,
+ "bytes_dropped_total": 1453250588,
  "files_kept_as_well": {
   "image": 1107,
   "data": 175,
