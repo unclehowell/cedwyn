@@ -1,0 +1,120 @@
+{
+  "schema": "cedwyn_mu_app_issues/v1",
+  "master_issue": "https://github.com/unclehowell/cedwyn/issues/636",
+  "generated_at": "2026-12-31",
+  "note": "Tracked adoption issues are not evidence of implementation or production verification. Status changes only when the app PR and built route are checked.",
+  "issues": {
+    "unclehowell/cedwyn-wales-3d": {
+      "app": "Wales 3D world",
+      "page": "/wales/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 86,
+      "url": "https://github.com/unclehowell/cedwyn-wales-3d/issues/86"
+    },
+    "unclehowell/cedwyn-argentina-3d": {
+      "app": "Argentina Tŷ Mawr 3D world",
+      "page": "/argentina/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 23,
+      "url": "https://github.com/unclehowell/cedwyn-argentina-3d/issues/23"
+    },
+    "unclehowell/cedwyn-tithe-h3": {
+      "app": "Tithe H3 map",
+      "page": "/tithe-h3/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 17,
+      "url": "https://github.com/unclehowell/cedwyn-tithe-h3/issues/17"
+    },
+    "unclehowell/cedwyn-chubut-h3": {
+      "app": "Chubut H3 map",
+      "page": "/chubut-h3/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 9,
+      "url": "https://github.com/unclehowell/cedwyn-chubut-h3/issues/9"
+    },
+    "unclehowell/cedwyn-hive": {
+      "app": "Hive",
+      "page": "/hive/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 87,
+      "url": "https://github.com/unclehowell/cedwyn-hive/issues/87"
+    },
+    "unclehowell/cedwyn-dartboard": {
+      "app": "Dartboard",
+      "page": "/dartboard/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 65,
+      "url": "https://github.com/unclehowell/cedwyn-dartboard/issues/65"
+    },
+    "unclehowell/cedwyn-analytics": {
+      "app": "Analytics",
+      "page": "/analytics/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 16,
+      "url": "https://github.com/unclehowell/cedwyn-analytics/issues/16"
+    },
+    "unclehowell/cedwyn-cloudflare": {
+      "app": "Cloudflare",
+      "page": "/cloudflare/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 6,
+      "url": "https://github.com/unclehowell/cedwyn-cloudflare/issues/6"
+    },
+    "unclehowell/cedwyn-spill": {
+      "app": "Spill",
+      "page": "/spill/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 29,
+      "url": "https://github.com/unclehowell/cedwyn-spill/issues/29"
+    },
+    "unclehowell/cedwyn-chat": {
+      "app": "Ask the Archive",
+      "page": "/chat/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 10,
+      "url": "https://github.com/unclehowell/cedwyn-chat/issues/10"
+    },
+    "unclehowell/cedwyn-mr-wolf": {
+      "app": "Mr Wolf",
+      "page": "/mr-wolf/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 29,
+      "url": "https://github.com/unclehowell/cedwyn-mr-wolf/issues/29"
+    },
+    "unclehowell/cedwyn-fcg": {
+      "app": "FCG",
+      "page": "/fcg/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 21,
+      "url": "https://github.com/unclehowell/cedwyn-fcg/issues/21"
+    },
+    "unclehowell/cedwyn-research": {
+      "app": "Research Library",
+      "page": "/research/",
+      "mode": "mirror",
+      "status": "tracked_issue_open",
+      "issue_number": 90,
+      "url": "https://github.com/unclehowell/cedwyn-research/issues/90"
+    },
+    "unclehowell/cedwyn-app": {
+      "app": "Case Office",
+      "page": "/app/",
+      "mode": "split-repo",
+      "status": "tracked_issue_open",
+      "issue_number": 11,
+      "url": "https://github.com/unclehowell/cedwyn-app/issues/11"
+    }
+  }
+}
