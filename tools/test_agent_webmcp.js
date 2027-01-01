@@ -75,6 +75,13 @@ async function main() {
   vm.runInNewContext(source, {
     window, document, navigator: {}, location, URL, console: quietConsole,
     fetch: async (url) => {
+      if (String(url).includes('/epistemology/bp-v-buckler-problem.json')) {
+        return {
+          ok: true,
+          headers: { get: () => 'application/json' },
+          text: async () => 'x'.repeat(35000)
+        };
+      }
       if (String(url).endsWith('/nomenclature/lexicon.json')) {
         return {
           ok: true,
@@ -110,15 +117,25 @@ async function main() {
   assert.equal(status.api, 'document.modelContext');
   assert.equal(status.verified, true);
   assert.equal(status.registered, true);
-  assert.equal(registered.length, 17, 'all seventeen tools must register');
+  assert.equal(registered.length, 21, 'all twenty-one tools must register');
   for (const name of [
     'get_cedwyn_flow_watch_health',
     'get_cedwyn_flow_watch_events',
-    'get_cedwyn_flow_watch_contract'
+    'get_cedwyn_flow_watch_contract',
+    'get_mu_inference_contract',
+    'get_bp_v_buckler_case_problem',
+    'get_bp_v_buckler_case_pack',
+    'get_mu_application_registry'
   ]) {
     assert.ok(registered.some(tool => tool.name === name), name + ' must be registered');
   }
   assert.equal(clientLoads, 0, 'catalogue client must load only when called');
+
+  const caseProblemTool = registered.find(item => item.name === 'get_bp_v_buckler_case_problem');
+  assert.ok(caseProblemTool, 'MU case problem tool should be registered');
+  const caseProblem = await caseProblemTool.execute({}, {});
+  assert.equal(caseProblem.chars, 35000, 'the complete MU case problem must not be truncated at the generic 30k resource limit');
+  assert.equal(caseProblem.path, '/epistemology/bp-v-buckler-problem.json');
 
   const nomenclatureTool = registered.find(item => item.name === 'search_cedwyn_nomenclature');
   assert.ok(nomenclatureTool, 'nomenclature search tool should be registered');
@@ -138,6 +155,6 @@ async function main() {
   assert.equal(result.record.assessment.interpretation, 'Interpretation kept separate.');
   assert.equal(clientLoads, 1, 'registered tool should lazy-load the catalogue client');
   assert.ok(queries.length >= 5, 'registered tool must issue central database queries');
-  console.log('WebMCP smoke test passed: 17 registered and verified, including nomenclature lookup and three flow-watch resources; Level 1 record read through registered tool.');
+  console.log('WebMCP smoke test passed: 21 registered and verified, including shared MU case resources (including a 35k untruncated case read), nomenclature lookup and flow-watch resources; Level 1 record read through registered tool.');
 }
 main().catch(err => { console.error(err); process.exitCode = 1; });

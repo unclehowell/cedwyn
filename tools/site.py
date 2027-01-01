@@ -8,6 +8,10 @@ CFG = json.load(open(ROOT / 'themes.json'))
 DIST = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else 'dist')
 shutil.copytree(ROOT / 'web', DIST, dirs_exist_ok=True)
 
+# The MU case pack and registry are canonical build outputs consumed by every application.
+import epistemology
+epistemology.run(DIST)
+
 # Keep the story hero asset in the final shared overlay, after binary deduplication.
 # The Case Office uses the same existing tight-cropped survey photo, without scan margins.
 _app_home = DIST / 'app' / 'index.html'

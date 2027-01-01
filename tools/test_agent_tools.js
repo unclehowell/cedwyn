@@ -108,7 +108,8 @@ async function main() {
   assert.ok(api && typeof api.run === 'function', 'agent fallback API should be available');
   assert.equal(clientLoads, 0, 'catalogue client should load lazily, not on every page view');
   for (const name of ['search_central_evidence_catalogue', 'get_central_evidence_record',
-    'search_central_observations', 'get_central_observation']) {
+    'search_central_observations', 'get_central_observation', 'get_mu_inference_contract',
+    'get_bp_v_buckler_case_problem', 'get_bp_v_buckler_case_pack', 'get_mu_application_registry']) {
     assert.ok(api.tools.includes(name), 'missing tool: ' + name);
   }
 

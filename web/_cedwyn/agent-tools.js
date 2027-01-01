@@ -89,6 +89,30 @@
       }
     },
     {
+      name: 'get_mu_inference_contract',
+      description: 'Read the common MU / Epistemic Zero inference contract for all BucklerFamily.Estate applications. Defines the shared problem tuple, answer-set rule, source-dependence checks, convergence conditions, human–AI comparison and probability safeguards. Public, read-only.',
+      inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+      readOnly: true
+    },
+    {
+      name: 'get_bp_v_buckler_case_problem',
+      description: 'Read the canonical versioned BP v Buckler / Great House Farm problem: claims, alternatives, owner-attributed positions, source families, procedural distinctions, open questions and evidence limits. Owner hypotheses are not automatically findings. Public, read-only.',
+      inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+      readOnly: true
+    },
+    {
+      name: 'get_bp_v_buckler_case_pack',
+      description: 'Read the human-readable source-led BP v Buckler case pack, including the separate 1962 and 1974 procedural tracks and unresolved parcel question. Public, read-only.',
+      inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+      readOnly: true
+    },
+    {
+      name: 'get_mu_application_registry',
+      description: 'Read the generated inventory of all registered BucklerFamily.Estate application repositories and their recorded MU adoption issue/status. Inventory counts are not treated as proof of live route count. Public, read-only.',
+      inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+      readOnly: true
+    },
+    {
       name: 'list_case_public_resources',
       description: 'List machine-readable resources for the current section or the whole site (agents.json, llms.txt, agent-index.json, /db/stats.json, GraphQL, etc.). Read-only.',
       inputSchema: {
@@ -631,6 +655,11 @@
       { path: '/x78s8jej33i8f8rrj4is88/flow-contract.json', kind: 'json', note: 'Machine-readable mandatory flow-watch protocol' },
       { path: '/x78s8jej33i8f8rrj4is88/webmcp.json', kind: 'json', note: 'Agent bridge machine resource registry' },
       { path: '/academy/work.json', kind: 'json', note: 'Open agent jobs' },
+      { path: '/epistemology/', kind: 'html', note: 'Shared MU human–AI inference and BP v Buckler case' },
+      { path: '/epistemology/UNIFIED-INFERENCE.md', kind: 'text', note: 'Canonical MU inference contract' },
+      { path: '/epistemology/BP-V-BUCKLER-MU-CASE-PACK.md', kind: 'text', note: 'Source-led historical case pack' },
+      { path: '/epistemology/bp-v-buckler-problem.json', kind: 'json', note: 'Versioned claims, hypotheses, grounds and unresolved questions' },
+      { path: '/epistemology/applications.json', kind: 'json', note: 'All-app repository inventory and adoption status' },
       { path: '/db/stats.json', kind: 'json', note: 'Catalogue database counts and version' },
       { path: '/db/config.json', kind: 'json', note: 'SQLite chunk layout for sql.js-httpvfs' },
       { path: '/db/blobmap.json', kind: 'json', note: 'Path → blob byte locations in the DB' },
@@ -671,7 +700,9 @@
       return r.text().then(function (body) {
         var text = body;
         if (ct.indexOf('html') >= 0) text = textFromHtml(body);
-        if (text.length > MAX_CHARS) text = text.slice(0, MAX_CHARS) + '\n…[truncated at ' + MAX_CHARS + ' chars]';
+        // The canonical MU problem is a structured case pack; allow it more room than ordinary page reads.
+        var limit = path.indexOf('/epistemology/') === 0 ? 50000 : MAX_CHARS;
+        if (text.length > limit) text = text.slice(0, limit) + '\n…[truncated at ' + limit + ' chars]';
         return { path: path, contentType: ct, chars: text.length, text: text };
       });
     });
@@ -742,6 +773,14 @@
         return searchCentralObservations(args.q, args.limit);
       case 'get_central_observation':
         return getCentralObservation(args.key);
+      case 'get_mu_inference_contract':
+        return readResource('/epistemology/UNIFIED-INFERENCE.md');
+      case 'get_bp_v_buckler_case_problem':
+        return readResource('/epistemology/bp-v-buckler-problem.json');
+      case 'get_bp_v_buckler_case_pack':
+        return readResource('/epistemology/BP-V-BUCKLER-MU-CASE-PACK.md');
+      case 'get_mu_application_registry':
+        return readResource('/epistemology/applications.json');
       case 'list_case_public_resources':
         return listResources(args.section);
       case 'read_case_public_resource':
