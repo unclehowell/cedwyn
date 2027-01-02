@@ -1,12 +1,12 @@
 {
  "schema": "cedwyn-proposal/0.1.0",
  "kind": "catalogue_candidates_rolling_30d",
- "created": "2027-01-01",
+ "created": "2027-01-02",
  "note": "Add-only candidate list from the daily evidence resync (cedwyn#582). Nothing here is a catalogue record; no record ID is minted. Each item asks the spill / catalogue process whether a record should be added (catalogue-change PR). Existing records are never changed.",
  "counts": {
   "mail": 0,
   "spill": 0,
-  "online": 0,
+  "online": 5,
   "labelled": 0,
   "spill_pending": 277,
   "catalogue_rows_checked": 2670
@@ -381,7 +381,96 @@
     "penarth"
    ],
    "first_seen": "2026-12-04"
+  },
+  {
+   "key": "online:tna:LL/1763/55",
+   "source": "online:tna",
+   "title": "William Phillip",
+   "date_display": "1763",
+   "holder": "National Library of Wales: Department of Collection Services",
+   "type": "archive catalogue entry",
+   "summary": "Will. Diocese: Llandaf Parish: Llandough-juxta-Penarth County: Glamorgan",
+   "reference": "LL/1763/55",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/1f8cb3e6-d427-4a90-b60f-a7475216607f",
+   "query": "Llandough juxta Penarth",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "llandough",
+    "penarth"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "key": "online:tna:LL/1722/67",
+   "source": "online:tna",
+   "title": "Edward Vaughan, Mr, Gent",
+   "date_display": "1722",
+   "holder": "National Library of Wales: Department of Collection Services",
+   "type": "archive catalogue entry",
+   "summary": "Will. Diocese: Llandaf Parish: Llandough-juxta-Penarth County: Glamorgan",
+   "reference": "LL/1722/67",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/229b4e49-7483-4fb3-ade9-b9a2514c2316",
+   "query": "Llandough juxta Penarth",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "llandough",
+    "penarth"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "key": "online:tna:LL/1805/58",
+   "source": "online:tna",
+   "title": "John Mathew, Gent",
+   "date_display": "1805",
+   "holder": "National Library of Wales: Department of Collection Services",
+   "type": "archive catalogue entry",
+   "summary": "Bond. Diocese: Llandaf Parish: Llandough-juxta-Penarth County: Glamorgan",
+   "reference": "LL/1805/58",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/0c27e44e-53a2-47ca-a6ba-103fb6a2fde3",
+   "query": "Llandough juxta Penarth",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "llandough",
+    "penarth"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "key": "online:tna:LL/1685/100",
+   "source": "online:tna",
+   "title": "Elizabeth Thomas",
+   "date_display": "1685",
+   "holder": "National Library of Wales: Department of Collection Services",
+   "type": "archive catalogue entry",
+   "summary": "Bond. Diocese: Llandaf Parish: Llandough-juxta-Penarth County: Glamorgan",
+   "reference": "LL/1685/100",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/543a3247-6890-40f0-ba76-3d8b164c928f",
+   "query": "Llandough juxta Penarth",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "llandough",
+    "penarth"
+   ],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "key": "online:tna:MH 12/16246/221",
+   "source": "online:tna",
+   "title": "Content: Folio 380. Form A: summary list numbers of inmates admitted to and discharged from...",
+   "date_display": "2 Oct 1841",
+   "holder": "The National Archives, Kew",
+   "type": "archive catalogue entry",
+   "summary": "Content: Folio 380. Form A: summary list numbers of inmates admitted to and discharged from the Cardiff Poor Law Union Workhouse, by age, sex and district. Numbers of inmates belonging to each parish is given for: Cardiff, Barry, Bonvilston, Cadoxton Caerau, Cogan, Eglwysilan, Llanedarne, Lisvane, Llantwit Vardre [Llantwit Fardre], Llantrithyd, Llancarvan, Llandaff, Llantrisant, Llanilltern, Leckw",
+   "reference": "MH 12/16246/221",
+   "url": "https://discovery.nationalarchives.gov.uk/details/r/C10563025",
+   "query": "Leckwith Llandough",
+   "proposed_kind": "evidence",
+   "scope_terms": [
+    "cogan"
+   ],
+   "first_seen": "2027-01-02"
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }
